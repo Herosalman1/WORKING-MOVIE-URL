@@ -18,7 +18,10 @@
             align-items: center;
             justify-content: center;
             padding: 16px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
         }
+        body::-webkit-scrollbar { display: none; }
 
         /* MAIN SIGNATURE PORTAL FRAME */
         .portal-frame {
@@ -218,9 +221,10 @@
             display: flex;
             flex-direction: column;
             gap: 8px;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
         }
-        .portal-body::-webkit-scrollbar { width: 5px; }
-        .portal-body::-webkit-scrollbar-thumb { background: #232b3d; border-radius: 4px; }
+        .portal-body::-webkit-scrollbar { display: none; }
 
         .movie-row {
             background: #101520;
@@ -414,27 +418,6 @@
             50% { transform: scale(1.25); }
         }
 
-        /* Toast */
-        .toast {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background: #141926;
-            border: 1px solid #ff003c;
-            color: #fff;
-            padding: 10px 16px;
-            border-radius: 10px;
-            font-size: 12.5px;
-            font-weight: 600;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
-            opacity: 0;
-            transform: translateY(-20px);
-            transition: 0.25s;
-            z-index: 9999;
-            pointer-events: none;
-        }
-        .toast.show { opacity: 1; transform: translateY(0); }
-
         @media (max-width: 560px) {
             .add-row { flex-wrap: wrap; }
             .btn-save-top { width: 100%; justify-content: center; }
@@ -496,8 +479,6 @@
     </div>
 </div>
 
-<div id="toast" class="toast"></div>
-
 <script>
     // GitHub Credentials (Auto-Connected)
     const TOKEN_PART_1 = "ghp_4c1hOQ3TUwZodG7zlVi";
@@ -511,17 +492,9 @@
 
     window.addEventListener('DOMContentLoaded', loadFromGitHub);
 
-    function showToast(msg) {
-        const t = document.getElementById('toast');
-        t.textContent = msg;
-        t.classList.add('show');
-        setTimeout(() => t.classList.remove('show'), 2400);
-    }
-
     function extractMovieName(rawUrl) {
         try {
             const trimmed = rawUrl.trim();
-            // Extract text strictly between "https://" (or "http://") and the first "/"
             const betweenMatch = trimmed.match(/^https?:\/\/([^/]+)/i);
             if (betweenMatch && betweenMatch[1]) {
                 return betweenMatch[1].replace(/^www\./i, '').trim();
@@ -580,7 +553,7 @@
             fileSha = data.sha;
             moviesList = JSON.parse(decodeURIComponent(escape(atob(data.content))));
             localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
-            setSyncUI('ok', 'SYNCED ✓', 'fa-solid fa-circle-check');
+            setSyncUI('ok', 'DONE', 'fa-solid fa-circle-check');
             renderMovies();
         } catch (e) {
             const cached = localStorage.getItem('cinevault_backup');
@@ -592,7 +565,6 @@
 
     async function manualGitSync() {
         await loadFromGitHub();
-        showToast("GitHub Synced!");
     }
 
     async function saveToGitHub(msg = "Updated movies.json") {
@@ -613,10 +585,9 @@
             if (!res.ok) throw new Error("Save failed");
             const data = await res.json();
             fileSha = data.content.sha;
-            setSyncUI('ok', 'SYNCED ✓', 'fa-solid fa-circle-check');
+            setSyncUI('ok', 'DONE', 'fa-solid fa-circle-check');
         } catch (e) {
             setSyncUI('error', 'SAVE ERROR', 'fa-solid fa-triangle-exclamation');
-            showToast("GitHub Save Error!");
         }
     }
 
@@ -626,12 +597,10 @@
         const url = urlEl.value.trim();
 
         if (!url || (!url.startsWith('http://') && !url.startsWith('https://'))) {
-            showToast("Sahi URL paste karein!");
             return;
         }
 
         if (moviesList.some(m => m.url === url)) {
-            showToast("Yeh link pehle se save hai!");
             return;
         }
 
@@ -644,7 +613,6 @@
         document.getElementById('autoNameLine').classList.remove('show');
 
         renderMovies();
-        showToast(`Saved: ${title}`);
         await saveToGitHub(`Added: ${title}`);
     }
 
@@ -669,13 +637,11 @@
 
     function copyLink(url) {
         navigator.clipboard.writeText(url);
-        showToast("Link copied!");
     }
 
     function startVoiceSearch() {
         const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
         if (!SpeechRec) {
-            showToast("Voice search supported nahi hai!");
             return;
         }
         const rec = new SpeechRec();
