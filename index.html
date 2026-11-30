@@ -457,7 +457,7 @@
             </div>
             <button class="top-pill-btn sync-btn" id="btnSync" onclick="manualGitSync()">
                 <i class="fa-solid fa-circle-check" id="syncIcon"></i>
-                <span id="syncLabel">SYNCED ✓</span>
+                <span id="syncLabel">SYNCED</span>
             </button>
         </div>
     </div>
@@ -520,28 +520,15 @@
 
     function extractMovieName(rawUrl) {
         try {
-            const urlObj = new URL(rawUrl.trim());
-            const hostname = urlObj.hostname.replace(/^www\./, '');
-            let pathSegments = urlObj.pathname.split('/').filter(Boolean);
-            const paramName = urlObj.searchParams.get('title') || urlObj.searchParams.get('name') || urlObj.searchParams.get('v');
-            let candidate = "";
-
-            if (pathSegments.length > 0) {
-                candidate = decodeURIComponent(pathSegments[pathSegments.length - 1]);
-                if (/^(watch|download|play|video|movie|embed|index\.html|index\.php)$/i.test(candidate) && pathSegments.length > 1) {
-                    candidate = decodeURIComponent(pathSegments[pathSegments.length - 2]);
-                }
-            } else if (paramName) {
-                candidate = decodeURIComponent(paramName);
+            const trimmed = rawUrl.trim();
+            // Extract text strictly between "https://" (or "http://") and the first "/"
+            const betweenMatch = trimmed.match(/^https?:\/\/([^/]+)/i);
+            if (betweenMatch && betweenMatch[1]) {
+                return betweenMatch[1].replace(/^www\./i, '').trim();
             }
 
-            if (!candidate) return hostname.split('.')[0].toUpperCase();
-
-            candidate = candidate.replace(/\.(mp4|mkv|avi|mov|webm|m3u8|html|htm|php|aspx|zip|rar)$/i, '');
-            candidate = candidate.replace(/[-_.+]+/g, ' ').trim().replace(/\s+/g, ' ');
-            candidate = candidate.replace(/\b(19\d{2}|20\d{2})\b/, '($1)');
-            candidate = candidate.split(' ').map(w => w.startsWith('(') ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-            return candidate || hostname;
+            const urlObj = new URL(trimmed);
+            return urlObj.hostname.replace(/^www\./, '').trim() || "Saved Movie";
         } catch (e) {
             return "Saved Movie";
         }
