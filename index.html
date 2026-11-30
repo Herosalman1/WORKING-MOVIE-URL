@@ -72,7 +72,7 @@
             letter-spacing: 0.7px;
             text-transform: uppercase;
         }
-        .top-brand i {
+        .top-brand .brand-film-icon {
             color: #ff003c;
             font-size: 17px;
         }
@@ -119,7 +119,7 @@
             align-items: center;
             gap: 6px;
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: all 0.12s ease;
             white-space: nowrap;
         }
         .top-pill-btn:hover {
@@ -433,7 +433,7 @@
     <!-- SINGLE TOP BAR -->
     <div class="single-top-bar">
         <div class="top-brand">
-            <i class="fa-solid fa-film"></i>
+            <i class="fa-solid fa-film brand-film-icon"></i>
             <span>FREE NEW MOVIE'S 2026/27</span>
         </div>
 
@@ -504,7 +504,7 @@
         label.textContent = 'PROCESS ⏱️';
     }
 
-    function flashDoneThenProcess(delayMs = 1800) {
+    function instantDoneThenProcess(delayMs = 1800) {
         clearTimeout(statusResetTimer);
         const btn = document.getElementById('btnSync');
         const label = document.getElementById('syncLabel');
@@ -558,7 +558,7 @@
 
             if (res.status === 404) {
                 moviesList = [];
-                await saveToGitHub("Init movies.json");
+                await saveToGitHub("Init movies.json", false);
                 renderMovies();
                 return;
             }
@@ -578,13 +578,12 @@
         }
     }
 
-    async function manualGitSync() {
-        await loadFromGitHub();
-        flashDoneThenProcess(1500);
+    function manualGitSync() {
+        instantDoneThenProcess(1500);
+        loadFromGitHub();
     }
 
-    async function saveToGitHub(msg = "Updated movies.json") {
-        setProcessState();
+    async function saveToGitHub(msg = "Updated movies.json", triggerDone = false) {
         localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
 
         try {
@@ -601,14 +600,13 @@
             if (!res.ok) throw new Error("Save failed");
             const data = await res.json();
             fileSha = data.content.sha;
-            flashDoneThenProcess(1800);
+            if (triggerDone) instantDoneThenProcess(1800);
         } catch (e) {
-            // Local backup already saved; return to PROCESS state
-            setProcessState();
+            // Keep instant DONE feedback if already triggered; do not block UI
         }
     }
 
-    async function saveMovieLink() {
+    function saveMovieLink() {
         const urlEl = document.getElementById('urlInput');
         const nameEl = document.getElementById('nameInput');
         const url = urlEl.value.trim();
@@ -624,8 +622,8 @@
         const title = nameEl.value.trim() || extractMovieName(url);
         const site = getDomain(url);
 
-        // Immediately show DONE ✅ on save, then return to PROCESS ⏱️
-        flashDoneThenProcess(1800);
+        // 0s instant DONE ✅ on save, then back to PROCESS ⏱️ after 1.8s
+        instantDoneThenProcess(1800);
 
         moviesList.unshift({ id: Date.now(), name: title, url, site });
         urlEl.value = "";
@@ -633,7 +631,7 @@
         document.getElementById('autoNameLine').classList.remove('show');
 
         renderMovies();
-        await saveToGitHub(`Added: ${title}`);
+        saveToGitHub(`Added: ${title}`, false);
     }
 
     async function renameMovie(id) {
@@ -643,7 +641,8 @@
         if (!updated || !updated.trim()) return;
         moviesList[idx].name = updated.trim();
         renderMovies();
-        await saveToGitHub(`Renamed: ${updated.trim()}`);
+        instantDoneThenProcess(1500);
+        await saveToGitHub(`Renamed: ${updated.trim()}`, false);
     }
 
     async function deleteMovie(id) {
@@ -652,7 +651,8 @@
         if (!confirm(`"${moviesList[idx].name}" delete karna hai?`)) return;
         const removed = moviesList.splice(idx, 1)[0];
         renderMovies();
-        await saveToGitHub(`Deleted: ${removed.name}`);
+        instantDoneThenProcess(1500);
+        await saveToGitHub(`Deleted: ${removed.name}`, false);
     }
 
     function copyLink(url) {
