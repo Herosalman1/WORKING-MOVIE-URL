@@ -127,13 +127,16 @@
             color: #fff;
             background: rgba(255, 0, 60, 0.12);
         }
-        .top-pill-btn.sync-btn i { color: #ff003c; }
-        .top-pill-btn.sync-btn.ok {
+        .top-pill-btn.sync-btn.process {
+            border-color: rgba(255, 193, 7, 0.35);
+            color: #ffd43b;
+            background: rgba(255, 193, 7, 0.08);
+        }
+        .top-pill-btn.sync-btn.done {
             border-color: rgba(0, 234, 119, 0.35);
             color: #00ea77;
             background: rgba(0, 234, 119, 0.08);
         }
-        .top-pill-btn.sync-btn.ok i { color: #00ea77; }
 
         /* SABSE UPER ADD LINK INPUT BAR */
         .top-add-strip {
@@ -438,9 +441,8 @@
             <div class="total-pill">
                 TOTAL: <strong id="totalCount">0</strong>
             </div>
-            <button class="top-pill-btn sync-btn" id="btnSync" onclick="manualGitSync()">
-                <i class="fa-solid fa-circle-check" id="syncIcon"></i>
-                <span id="syncLabel">SYNCED</span>
+            <button class="top-pill-btn sync-btn process" id="btnSync" onclick="manualGitSync()">
+                <span id="syncLabel">PROCESS ⏱️</span>
             </button>
         </div>
     </div>
@@ -489,8 +491,31 @@
 
     let moviesList = [];
     let fileSha = null;
+    let statusResetTimer = null;
 
     window.addEventListener('DOMContentLoaded', loadFromGitHub);
+
+    function setProcessState() {
+        clearTimeout(statusResetTimer);
+        const btn = document.getElementById('btnSync');
+        const label = document.getElementById('syncLabel');
+        btn.classList.remove('done');
+        btn.classList.add('process');
+        label.textContent = 'PROCESS ⏱️';
+    }
+
+    function flashDoneThenProcess(delayMs = 1800) {
+        clearTimeout(statusResetTimer);
+        const btn = document.getElementById('btnSync');
+        const label = document.getElementById('syncLabel');
+        btn.classList.remove('process');
+        btn.classList.add('done');
+        label.textContent = 'DONE ✅';
+
+        statusResetTimer = setTimeout(() => {
+            setProcessState();
+        }, delayMs);
+    }
 
     function extractMovieName(rawUrl) {
         try {
@@ -523,18 +548,8 @@
         }
     }
 
-    function setSyncUI(status, text, iconClass) {
-        const btn = document.getElementById('btnSync');
-        const label = document.getElementById('syncLabel');
-        const icon = document.getElementById('syncIcon');
-        btn.classList.remove('ok');
-        if (status === 'ok') btn.classList.add('ok');
-        label.textContent = text;
-        icon.className = iconClass;
-    }
-
     async function loadFromGitHub() {
-        setSyncUI('loading', 'SYNCING...', 'fa-solid fa-spinner fa-spin');
+        setProcessState();
 
         try {
             const res = await fetch(`https://api.github.com/repos/${MY_REPO}/contents/${FILE_PATH}?t=${Date.now()}`, {
@@ -553,22 +568,23 @@
             fileSha = data.sha;
             moviesList = JSON.parse(decodeURIComponent(escape(atob(data.content))));
             localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
-            setSyncUI('ok', 'DONE', 'fa-solid fa-circle-check');
             renderMovies();
+            setProcessState();
         } catch (e) {
             const cached = localStorage.getItem('cinevault_backup');
             if (cached) moviesList = JSON.parse(cached);
-            setSyncUI('error', 'SYNC ERROR', 'fa-solid fa-triangle-exclamation');
             renderMovies();
+            setProcessState();
         }
     }
 
     async function manualGitSync() {
         await loadFromGitHub();
+        flashDoneThenProcess(1500);
     }
 
     async function saveToGitHub(msg = "Updated movies.json") {
-        setSyncUI('loading', 'SAVING...', 'fa-solid fa-spinner fa-spin');
+        setProcessState();
         localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
 
         try {
@@ -585,9 +601,10 @@
             if (!res.ok) throw new Error("Save failed");
             const data = await res.json();
             fileSha = data.content.sha;
-            setSyncUI('ok', 'DONE', 'fa-solid fa-circle-check');
+            flashDoneThenProcess(1800);
         } catch (e) {
-            setSyncUI('error', 'SAVE ERROR', 'fa-solid fa-triangle-exclamation');
+            // Local backup already saved; return to PROCESS state
+            setProcessState();
         }
     }
 
@@ -606,6 +623,9 @@
 
         const title = nameEl.value.trim() || extractMovieName(url);
         const site = getDomain(url);
+
+        // Immediately show DONE ✅ on save, then return to PROCESS ⏱️
+        flashDoneThenProcess(1800);
 
         moviesList.unshift({ id: Date.now(), name: title, url, site });
         urlEl.value = "";
