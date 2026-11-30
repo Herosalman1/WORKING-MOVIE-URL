@@ -65,7 +65,7 @@
         .top-brand {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
             color: #ffffff;
             font-weight: 800;
             font-size: 14.5px;
@@ -75,6 +75,12 @@
         .top-brand .brand-film-icon {
             color: #ff003c;
             font-size: 17px;
+        }
+        .premium-green-tick {
+            color: #00ea77;
+            font-size: 15px;
+            filter: drop-shadow(0 0 6px rgba(0, 234, 119, 0.45));
+            flex-shrink: 0;
         }
 
         .top-right-actions {
@@ -128,14 +134,24 @@
             background: rgba(255, 0, 60, 0.12);
         }
         .top-pill-btn.sync-btn.process {
-            border-color: rgba(255, 193, 7, 0.35);
+            border-color: rgba(255, 193, 7, 0.45);
             color: #ffd43b;
-            background: rgba(255, 193, 7, 0.08);
+            background: linear-gradient(135deg, rgba(255, 193, 7, 0.14), rgba(255, 159, 0, 0.05));
+            box-shadow: 0 0 12px rgba(255, 193, 7, 0.14);
         }
         .top-pill-btn.sync-btn.done {
-            border-color: rgba(0, 234, 119, 0.35);
+            border-color: rgba(0, 234, 119, 0.5);
             color: #00ea77;
-            background: rgba(0, 234, 119, 0.08);
+            background: linear-gradient(135deg, rgba(0, 234, 119, 0.16), rgba(0, 184, 94, 0.06));
+            box-shadow: 0 0 14px rgba(0, 234, 119, 0.22);
+        }
+        .status-emoji {
+            font-size: 13.5px;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.25));
         }
 
         /* SABSE UPER ADD LINK INPUT BAR */
@@ -435,6 +451,7 @@
         <div class="top-brand">
             <i class="fa-solid fa-film brand-film-icon"></i>
             <span>FREE NEW MOVIE'S 2026/27</span>
+            <i class="fa-solid fa-circle-check premium-green-tick" title="Premium Verified"></i>
         </div>
 
         <div class="top-right-actions">
@@ -442,7 +459,7 @@
                 TOTAL: <strong id="totalCount">0</strong>
             </div>
             <button class="top-pill-btn sync-btn process" id="btnSync" onclick="manualGitSync()">
-                <span id="syncLabel">PROCESS ⏱️</span>
+                <span id="syncLabel">PROCESS <span class="status-emoji">⏱️</span></span>
             </button>
         </div>
     </div>
@@ -495,13 +512,26 @@
 
     window.addEventListener('DOMContentLoaded', loadFromGitHub);
 
+    function normalizeUrl(rawUrl) {
+        try {
+            const u = new URL(rawUrl.trim());
+            u.protocol = 'https:';
+            u.hostname = u.hostname.replace(/^www\./i, '').toLowerCase();
+            u.hash = '';
+            let path = u.pathname.replace(/\/+$/, '');
+            return `${u.origin}${path}${u.search}`;
+        } catch (e) {
+            return rawUrl.trim().replace(/\/+$/, '').toLowerCase();
+        }
+    }
+
     function setProcessState() {
         clearTimeout(statusResetTimer);
         const btn = document.getElementById('btnSync');
         const label = document.getElementById('syncLabel');
         btn.classList.remove('done');
         btn.classList.add('process');
-        label.textContent = 'PROCESS ⏱️';
+        label.innerHTML = 'PROCESS <span class="status-emoji">⏱️</span>';
     }
 
     function instantDoneThenProcess(delayMs = 1800) {
@@ -510,7 +540,7 @@
         const label = document.getElementById('syncLabel');
         btn.classList.remove('process');
         btn.classList.add('done');
-        label.textContent = 'DONE ✅';
+        label.innerHTML = 'DONE <span class="status-emoji">✅</span>';
 
         statusResetTimer = setTimeout(() => {
             setProcessState();
@@ -566,7 +596,14 @@
 
             const data = await res.json();
             fileSha = data.sha;
-            moviesList = JSON.parse(decodeURIComponent(escape(atob(data.content))));
+            const parsed = JSON.parse(decodeURIComponent(escape(atob(data.content))));
+            const seen = new Set();
+            moviesList = (Array.isArray(parsed) ? parsed : []).filter(item => {
+                const key = normalizeUrl(item.url || '');
+                if (!key || seen.has(key)) return false;
+                seen.add(key);
+                return true;
+            });
             localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
             renderMovies();
             setProcessState();
@@ -602,7 +639,7 @@
             fileSha = data.content.sha;
             if (triggerDone) instantDoneThenProcess(1800);
         } catch (e) {
-            // Keep instant DONE feedback if already triggered; do not block UI
+            // Keep UI responsive without popups
         }
     }
 
@@ -615,23 +652,27 @@
             return;
         }
 
-        if (moviesList.some(m => m.url === url)) {
-            return;
-        }
-
+        const normNew = normalizeUrl(url);
+        const existingIndex = moviesList.findIndex(m => normalizeUrl(m.url) === normNew || m.url.trim() === url);
         const title = nameEl.value.trim() || extractMovieName(url);
         const site = getDomain(url);
 
-        // 0s instant DONE ✅ on save, then back to PROCESS ⏱️ after 1.8s
         instantDoneThenProcess(1800);
 
-        moviesList.unshift({ id: Date.now(), name: title, url, site });
+        if (existingIndex !== -1) {
+            const existingId = moviesList[existingIndex].id || Date.now();
+            moviesList.splice(existingIndex, 1);
+            moviesList.unshift({ id: existingId, name: title, url, site });
+        } else {
+            moviesList.unshift({ id: Date.now(), name: title, url, site });
+        }
+
         urlEl.value = "";
         nameEl.value = "";
         document.getElementById('autoNameLine').classList.remove('show');
 
         renderMovies();
-        saveToGitHub(`Added: ${title}`, false);
+        saveToGitHub(existingIndex !== -1 ? `Replaced: ${title}` : `Added: ${title}`, false);
     }
 
     async function renameMovie(id) {
@@ -648,7 +689,6 @@
     async function deleteMovie(id) {
         const idx = moviesList.findIndex(m => m.id === id);
         if (idx === -1) return;
-        if (!confirm(`"${moviesList[idx].name}" delete karna hai?`)) return;
         const removed = moviesList.splice(idx, 1)[0];
         renderMovies();
         instantDoneThenProcess(1500);
@@ -656,7 +696,9 @@
     }
 
     function copyLink(url) {
-        navigator.clipboard.writeText(url);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).catch(() => {});
+        }
     }
 
     function startVoiceSearch() {
