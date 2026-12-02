@@ -8,6 +8,17 @@
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
 
+        @property --neon-angle {
+            syntax: '<angle>';
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        @keyframes spinNeonBorder {
+            0% { --neon-angle: 0deg; }
+            100% { --neon-angle: 360deg; }
+        }
+
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             background: #07090e;
@@ -75,12 +86,6 @@
         .top-brand .brand-film-icon {
             color: #ff003c;
             font-size: 17px;
-        }
-        .premium-green-tick {
-            color: #00ea77;
-            font-size: 15px;
-            filter: drop-shadow(0 0 6px rgba(0, 234, 119, 0.45));
-            flex-shrink: 0;
         }
 
         .top-right-actions {
@@ -239,13 +244,14 @@
             padding: 14px 16px;
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 9px;
             scrollbar-width: none;
             -ms-overflow-style: none;
         }
         .portal-body::-webkit-scrollbar { display: none; }
 
         .movie-row {
+            position: relative;
             background: #101520;
             border: 1px solid #1e2536;
             border-radius: 11px;
@@ -261,6 +267,39 @@
             background: #141a28;
             transform: translateX(2px);
         }
+
+        /* PINNED ROW: BARIK LIGHT BLUE RUNNING NEON BORDER */
+        .movie-row.pinned-row {
+            border: 1px solid transparent;
+            background:
+                linear-gradient(#101624, #101624) padding-box,
+                conic-gradient(
+                    from var(--neon-angle),
+                    rgba(56, 217, 255, 0.12) 0%,
+                    rgba(56, 217, 255, 0.12) 68%,
+                    #38d9ff 82%,
+                    #a5f3fc 90%,
+                    #38d9ff 96%,
+                    rgba(56, 217, 255, 0.12) 100%
+                ) border-box;
+            animation: spinNeonBorder 3.2s linear infinite;
+            box-shadow: 0 0 10px rgba(56, 217, 255, 0.14);
+        }
+        .movie-row.pinned-row:hover {
+            background:
+                linear-gradient(#131b2b, #131b2b) padding-box,
+                conic-gradient(
+                    from var(--neon-angle),
+                    rgba(56, 217, 255, 0.18) 0%,
+                    rgba(56, 217, 255, 0.18) 65%,
+                    #38d9ff 80%,
+                    #ffffff 90%,
+                    #38d9ff 96%,
+                    rgba(56, 217, 255, 0.18) 100%
+                ) border-box;
+            box-shadow: 0 0 14px rgba(56, 217, 255, 0.24);
+        }
+
         .row-info {
             display: flex;
             align-items: center;
@@ -342,6 +381,24 @@
         }
         .icon-act:hover { color: #fff; border-color: #3c4863; }
         .icon-act.del:hover { color: #ff003c; border-color: #ff003c; }
+
+        /* PIN BUTTON HIDDEN BY DEFAULT, SHOWS ON HOVER */
+        .icon-act.pin-btn {
+            opacity: 0;
+            transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+        }
+        .icon-act.pin-btn:hover {
+            opacity: 1;
+            color: #38d9ff;
+            border-color: #38d9ff;
+        }
+        .icon-act.pin-btn.active:hover {
+            opacity: 1;
+            color: #38d9ff;
+            border-color: rgba(56, 217, 255, 0.65);
+            background: rgba(56, 217, 255, 0.14);
+            box-shadow: 0 0 8px rgba(56, 217, 255, 0.25);
+        }
 
         .btn-open {
             height: 34px;
@@ -451,7 +508,6 @@
         <div class="top-brand">
             <i class="fa-solid fa-film brand-film-icon"></i>
             <span>FREE NEW MOVIE'S 2026/27</span>
-            <i class="fa-solid fa-circle-check premium-green-tick" title="Premium Verified"></i>
         </div>
 
         <div class="top-right-actions">
@@ -660,11 +716,25 @@
         instantDoneThenProcess(1800);
 
         if (existingIndex !== -1) {
-            const existingId = moviesList[existingIndex].id || Date.now();
+            const existingItem = moviesList[existingIndex];
+            const existingId = existingItem.id || Date.now();
+            const isPinned = !!existingItem.pinned;
+            const pinnedAt = existingItem.pinnedAt || null;
             moviesList.splice(existingIndex, 1);
-            moviesList.unshift({ id: existingId, name: title, url, site });
+
+            const updatedObj = { id: existingId, name: title, url, site, pinned: isPinned, pinnedAt };
+            if (isPinned) {
+                moviesList.unshift(updatedObj);
+            } else {
+                const firstUnpinned = moviesList.findIndex(m => !m.pinned);
+                if (firstUnpinned === -1) moviesList.push(updatedObj);
+                else moviesList.splice(firstUnpinned, 0, updatedObj);
+            }
         } else {
-            moviesList.unshift({ id: Date.now(), name: title, url, site });
+            const newObj = { id: Date.now(), name: title, url, site, pinned: false, pinnedAt: null };
+            const firstUnpinned = moviesList.findIndex(m => !m.pinned);
+            if (firstUnpinned === -1) moviesList.push(newObj);
+            else moviesList.splice(firstUnpinned, 0, newObj);
         }
 
         urlEl.value = "";
@@ -673,6 +743,29 @@
 
         renderMovies();
         saveToGitHub(existingIndex !== -1 ? `Replaced: ${title}` : `Added: ${title}`, false);
+    }
+
+    async function togglePin(id) {
+        const idx = moviesList.findIndex(m => m.id === id);
+        if (idx === -1) return;
+
+        const item = moviesList[idx];
+        item.pinned = !item.pinned;
+        item.pinnedAt = item.pinned ? Date.now() : null;
+
+        moviesList.splice(idx, 1);
+
+        if (item.pinned) {
+            moviesList.unshift(item);
+        } else {
+            const firstUnpinned = moviesList.findIndex(m => !m.pinned);
+            if (firstUnpinned === -1) moviesList.push(item);
+            else moviesList.splice(firstUnpinned, 0, item);
+        }
+
+        renderMovies();
+        instantDoneThenProcess(1500);
+        await saveToGitHub(`${item.pinned ? 'Pinned' : 'Unpinned'}: ${item.name}`, false);
     }
 
     async function renameMovie(id) {
@@ -724,7 +817,12 @@
         const q = document.getElementById('searchInput').value.toLowerCase().trim();
         document.getElementById('totalCount').textContent = moviesList.length;
 
-        const filtered = moviesList.filter(m =>
+        const sortedList = [
+            ...moviesList.filter(m => m.pinned),
+            ...moviesList.filter(m => !m.pinned)
+        ];
+
+        const filtered = sortedList.filter(m =>
             (m.name || '').toLowerCase().includes(q) ||
             (m.site || '').toLowerCase().includes(q) ||
             (m.url || '').toLowerCase().includes(q)
@@ -738,8 +836,9 @@
         container.innerHTML = filtered.map((m, i) => {
             const domain = m.site || getDomain(m.url);
             const logo = `https://www.google.com/s2/favicons?domain=${domain}&sz=64`;
+            const isPinned = !!m.pinned;
             return `
-            <div class="movie-row">
+            <div class="movie-row ${isPinned ? 'pinned-row' : ''}">
                 <div class="row-info">
                     <span class="sno-badge">${i + 1}</span>
                     <div class="site-logo">
@@ -751,6 +850,9 @@
                     </div>
                 </div>
                 <div class="row-btns">
+                    <button class="icon-act pin-btn ${isPinned ? 'active' : ''}" onclick="togglePin(${m.id})" title="${isPinned ? 'Unpin' : 'Pin'}">
+                        <i class="fa-solid fa-thumbtack"></i>
+                    </button>
                     <button class="icon-act" onclick="copyLink('${m.url.replace(/'/g, "\\'")}')" title="Copy"><i class="fa-solid fa-copy"></i></button>
                     <button class="icon-act" onclick="renameMovie(${m.id})" title="Rename"><i class="fa-solid fa-pen"></i></button>
                     <button class="icon-act del" onclick="deleteMovie(${m.id})" title="Delete"><i class="fa-solid fa-trash-can"></i></button>
