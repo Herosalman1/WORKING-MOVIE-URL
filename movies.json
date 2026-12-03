@@ -522,5 +522,15 @@
     "logo": "https://nomorflix.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796281072288,
+    "name": "moviebite.org",
+    "url": "https://moviebite.org/",
+    "site": "moviebite.org",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=moviebite.org&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
