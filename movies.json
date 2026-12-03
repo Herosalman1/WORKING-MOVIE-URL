@@ -50,16 +50,6 @@
     "customLogo": ""
   },
   {
-    "id": 1796044193938,
-    "name": "web.nxsha.app",
-    "url": "https://web.nxsha.app/",
-    "site": "nxsha.app",
-    "pinned": true,
-    "pinnedAt": 1796230923654,
-    "logo": "https://www.google.com/s2/favicons?domain=nxsha.app&sz=64",
-    "customLogo": ""
-  },
-  {
     "id": 1796023063911,
     "name": "7REELS",
     "url": "https://7reels.cc/",
@@ -1200,7 +1190,7 @@
     "name": "nmovies.app",
     "url": "https://nmovies.app/",
     "site": "nmovies.app",
-    "customLogo": "",
+    "customLogo": "https://nmovies.app/favicon.ico",
     "logo": "https://nmovies.app/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1214,5 +1204,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/123-movies.best.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796044193938,
+    "name": "web.nxsha.app",
+    "url": "https://web.nxsha.app/",
+    "site": "nxsha.app",
+    "pinned": false,
+    "pinnedAt": null,
+    "logo": "https://www.google.com/s2/favicons?domain=nxsha.app&sz=64",
+    "customLogo": ""
   }
 ]
