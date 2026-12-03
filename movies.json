@@ -932,5 +932,15 @@
     "logo": "https://www.movy.sx/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286080539,
+    "name": "racz.to",
+    "url": "http://www.racz.to/",
+    "site": "racz.to",
+    "customLogo": "",
+    "logo": "http://www.racz.to/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
