@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796288339124,
+    "name": "1tube.org",
+    "url": "https://www.1tube.org/watch/1510775",
+    "site": "1tube.org",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=1tube.org&sz=128",
+    "pinned": true,
+    "pinnedAt": 1796288790579
+  },
+  {
     "id": 1796280478331,
     "name": "svstream.cc",
     "url": "https://svstream.cc/#/",
@@ -1078,7 +1088,7 @@
     "name": "moviescountdown.com",
     "url": "https://moviescountdown.com/",
     "site": "moviescountdown.com",
-    "customLogo": "",
+    "customLogo": "https://moviescountdown.com/favicon.ico",
     "logo": "https://moviescountdown.com/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1088,7 +1098,7 @@
     "name": "simkl.com",
     "url": "https://simkl.com/9212101/dashboard/",
     "site": "simkl.com",
-    "customLogo": "",
+    "customLogo": "https://simkl.com/favicon.ico",
     "logo": "https://simkl.com/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1118,7 +1128,7 @@
     "name": "youplex.cc",
     "url": "https://youplex.cc/",
     "site": "youplex.cc",
-    "customLogo": "",
+    "customLogo": "https://youplex.cc/favicon.ico",
     "logo": "https://youplex.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1128,18 +1138,8 @@
     "name": "dvdeez.top",
     "url": "https://dvdeez.top/",
     "site": "dvdeez.top",
-    "customLogo": "",
+    "customLogo": "https://dvdeez.top/favicon.ico",
     "logo": "https://dvdeez.top/favicon.ico",
-    "pinned": false,
-    "pinnedAt": null
-  },
-  {
-    "id": 1796288339124,
-    "name": "1tube.org",
-    "url": "https://www.1tube.org/watch/1510775",
-    "site": "1tube.org",
-    "customLogo": "",
-    "logo": "https://www.google.com/s2/favicons?domain=1tube.org&sz=128",
     "pinned": false,
     "pinnedAt": null
   }
