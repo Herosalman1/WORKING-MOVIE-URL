@@ -1246,5 +1246,15 @@
     "logo": "https://fmfau.com/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309781655,
+    "name": "kdesa.stream",
+    "url": "https://kdesa.stream/",
+    "site": "kdesa.stream",
+    "customLogo": "",
+    "logo": "https://kdesa.stream/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
