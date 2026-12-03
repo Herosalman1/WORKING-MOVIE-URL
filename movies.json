@@ -902,5 +902,15 @@
     "logo": "https://7movies.ac/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285959130,
+    "name": "7shows.st",
+    "url": "https://7shows.st/",
+    "site": "7shows.st",
+    "customLogo": "",
+    "logo": "https://7shows.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
