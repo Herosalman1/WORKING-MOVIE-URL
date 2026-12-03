@@ -462,5 +462,15 @@
     "logo": "https://daoban.lol/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796279287974,
+    "name": "cinetaro.to",
+    "url": "https://cinetaro.to/home",
+    "site": "cinetaro.to",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/cinetaro.to.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
