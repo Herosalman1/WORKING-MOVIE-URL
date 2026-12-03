@@ -922,5 +922,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=vumeto.live&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286073627,
+    "name": "movy.sx",
+    "url": "https://www.movy.sx/",
+    "site": "movy.sx",
+    "customLogo": "",
+    "logo": "https://www.movy.sx/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
