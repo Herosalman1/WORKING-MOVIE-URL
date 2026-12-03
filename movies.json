@@ -732,5 +732,15 @@
     "logo": "https://bingebang.sx/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284608188,
+    "name": "spacedom.live",
+    "url": "https://spacedom.live/",
+    "site": "spacedom.live",
+    "customLogo": "",
+    "logo": "https://spacedom.live/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
