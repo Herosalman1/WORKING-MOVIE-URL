@@ -1062,5 +1062,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=sweetfox.app&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286589356,
+    "name": "111flix.net",
+    "url": "https://111flix.net/",
+    "site": "111flix.net",
+    "customLogo": "",
+    "logo": "https://111flix.net/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
