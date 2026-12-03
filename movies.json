@@ -1162,5 +1162,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=cineby.ninja&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796295145330,
+    "name": "ww1.goojara.to",
+    "url": "https://ww1.goojara.to/",
+    "site": "goojara.to",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/ww1.goojara.to.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
