@@ -1022,5 +1022,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=cinelite.xyz&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286534169,
+    "name": "flystream.net",
+    "url": "https://flystream.net/",
+    "site": "flystream.net",
+    "customLogo": "",
+    "logo": "https://flystream.net/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
