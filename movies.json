@@ -822,5 +822,15 @@
     "logo": "https://shuttletv.pk/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285409167,
+    "name": "shuttletv.me",
+    "url": "https://shuttletv.me/",
+    "site": "shuttletv.me",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=shuttletv.me&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
