@@ -992,5 +992,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=vivarium.st&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286360223,
+    "name": "vivarium.cx",
+    "url": "https://vivarium.cx/",
+    "site": "vivarium.cx",
+    "customLogo": "",
+    "logo": "https://vivarium.cx/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
