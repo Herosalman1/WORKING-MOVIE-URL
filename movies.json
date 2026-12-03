@@ -1102,5 +1102,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=cinemacity.cc&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796288052307,
+    "name": "heartivewatch.pages.dev",
+    "url": "https://heartivewatch.pages.dev/",
+    "site": "pages.dev",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=pages.dev&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
