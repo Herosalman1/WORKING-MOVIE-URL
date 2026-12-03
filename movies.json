@@ -892,5 +892,15 @@
     "logo": "https://7movies.ws/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285952131,
+    "name": "7movies.ac",
+    "url": "https://7movies.ac/",
+    "site": "7movies.ac",
+    "customLogo": "",
+    "logo": "https://7movies.ac/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
