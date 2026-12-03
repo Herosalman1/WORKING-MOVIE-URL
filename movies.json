@@ -1296,5 +1296,15 @@
     "logo": "https://aether.ist/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309939709,
+    "name": "basement.rest",
+    "url": "https://basement.rest/",
+    "site": "basement.rest",
+    "customLogo": "",
+    "logo": "https://basement.rest/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
