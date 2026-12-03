@@ -512,5 +512,15 @@
     "logo": "https://diostream.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796280962929,
+    "name": "nomorflix.cc",
+    "url": "https://nomorflix.cc/",
+    "site": "nomorflix.cc",
+    "customLogo": "",
+    "logo": "https://nomorflix.cc/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
