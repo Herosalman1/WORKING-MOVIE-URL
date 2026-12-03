@@ -318,5 +318,13 @@
     "name": "NEXA",
     "url": "https://nexa.mov/",
     "site": "nexa.mov"
+  },
+  {
+    "id": 1796277408447,
+    "name": "zxcstream.com",
+    "url": "https://zxcstream.com/",
+    "site": "zxcstream.com",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
