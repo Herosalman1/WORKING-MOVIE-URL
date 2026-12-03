@@ -712,5 +712,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/toflix.co.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284465539,
+    "name": "vuflix.co",
+    "url": "https://vuflix.co/",
+    "site": "vuflix.co",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=vuflix.co&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
