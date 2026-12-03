@@ -552,5 +552,15 @@
     "logo": "https://movienig.ht/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796281783485,
+    "name": "reeflix.st",
+    "url": "https://reeflix.st/",
+    "site": "reeflix.st",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/reeflix.st.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
