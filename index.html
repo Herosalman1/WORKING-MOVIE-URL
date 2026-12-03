@@ -559,8 +559,9 @@
     const TOKEN_PART_1 = "ghp_4c1hOQ3TUwZodG7zlVi";
     const TOKEN_PART_2 = "LqqEJ86fNlc453Mwx";
     const GIT_TOKEN = TOKEN_PART_1 + TOKEN_PART_2;
-    const MY_REPO = "Herosalman1/LIVE-TV-SHOW";
+    const MY_REPO = "Herosalman1/WORKING-MOVIE-URL";
     const FILE_PATH = "movies.json";
+    const BACKUP_KEY = "cinevault_working_movie_url_backup";
 
     let moviesList = [];
     let fileSha = null;
@@ -660,11 +661,11 @@
                 seen.add(key);
                 return true;
             });
-            localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
+            localStorage.setItem(BACKUP_KEY, JSON.stringify(moviesList));
             renderMovies();
             setProcessState();
         } catch (e) {
-            const cached = localStorage.getItem('cinevault_backup');
+            const cached = localStorage.getItem(BACKUP_KEY);
             if (cached) moviesList = JSON.parse(cached);
             renderMovies();
             setProcessState();
@@ -677,7 +678,7 @@
     }
 
     async function saveToGitHub(msg = "Updated movies.json", triggerDone = false) {
-        localStorage.setItem('cinevault_backup', JSON.stringify(moviesList));
+        localStorage.setItem(BACKUP_KEY, JSON.stringify(moviesList));
 
         try {
             const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(moviesList, null, 2))));
