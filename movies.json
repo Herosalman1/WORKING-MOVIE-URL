@@ -722,5 +722,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=vuflix.co&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284492251,
+    "name": "bingebang.sx",
+    "url": "https://bingebang.sx/",
+    "site": "bingebang.sx",
+    "customLogo": "",
+    "logo": "https://bingebang.sx/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
