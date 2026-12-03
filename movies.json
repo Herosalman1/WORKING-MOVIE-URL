@@ -812,5 +812,15 @@
     "logo": "https://hexa.su/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285399980,
+    "name": "shuttletv.pk",
+    "url": "https://shuttletv.pk/",
+    "site": "shuttletv.pk",
+    "customLogo": "",
+    "logo": "https://shuttletv.pk/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
