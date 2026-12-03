@@ -592,5 +592,15 @@
     "logo": "https://bingr.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796283535685,
+    "name": "lightflix.app",
+    "url": "https://lightflix.app/",
+    "site": "lightflix.app",
+    "customLogo": "",
+    "logo": "https://lightflix.app/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
