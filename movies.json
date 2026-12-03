@@ -1082,5 +1082,15 @@
     "logo": "https://moviescountdown.com/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796287733087,
+    "name": "simkl.com",
+    "url": "https://simkl.com/9212101/dashboard/",
+    "site": "simkl.com",
+    "customLogo": "",
+    "logo": "https://simkl.com/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
