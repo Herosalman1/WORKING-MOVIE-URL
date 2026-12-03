@@ -762,5 +762,15 @@
     "logo": "https://ghostflix.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285013849,
+    "name": "redflix.st",
+    "url": "https://redflix.st/",
+    "site": "redflix.st",
+    "customLogo": "",
+    "logo": "https://redflix.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
