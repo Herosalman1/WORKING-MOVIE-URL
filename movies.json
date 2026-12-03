@@ -852,5 +852,15 @@
     "logo": "https://fprime.at/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285808296,
+    "name": "popcornmovies.st",
+    "url": "https://popcornmovies.st/",
+    "site": "popcornmovies.st",
+    "customLogo": "",
+    "logo": "https://popcornmovies.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
