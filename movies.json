@@ -1112,5 +1112,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=pages.dev&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796288198387,
+    "name": "youplex.cc",
+    "url": "https://youplex.cc/",
+    "site": "youplex.cc",
+    "customLogo": "",
+    "logo": "https://youplex.cc/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
