@@ -942,5 +942,15 @@
     "logo": "http://www.racz.to/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286130162,
+    "name": "cinejoy.pk",
+    "url": "https://cinejoy.pk/",
+    "site": "cinejoy.pk",
+    "customLogo": "",
+    "logo": "https://cinejoy.pk/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
