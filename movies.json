@@ -548,7 +548,7 @@
     "name": "movienig.ht",
     "url": "https://movienig.ht/",
     "site": "movienig.ht",
-    "customLogo": "",
+    "customLogo": "https://movienig.ht/favicon.ico",
     "logo": "https://movienig.ht/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -560,6 +560,16 @@
     "site": "reeflix.st",
     "customLogo": "",
     "logo": "https://icons.duckduckgo.com/ip3/reeflix.st.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796282858033,
+    "name": "thugtv.st",
+    "url": "https://thugtv.st/",
+    "site": "thugtv.st",
+    "customLogo": "",
+    "logo": "https://thugtv.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
