@@ -842,5 +842,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=atlantic.bz&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285797549,
+    "name": "fprime.at",
+    "url": "https://fprime.at/",
+    "site": "fprime.at",
+    "customLogo": "",
+    "logo": "https://fprime.at/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
