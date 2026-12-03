@@ -492,5 +492,15 @@
     "logo": "https://moonflix.website/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796280478331,
+    "name": "svstream.cc",
+    "url": "https://svstream.cc/#/",
+    "site": "svstream.cc",
+    "customLogo": "",
+    "logo": "https://svstream.cc/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
