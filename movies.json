@@ -602,5 +602,15 @@
     "logo": "https://lightflix.app/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796283622913,
+    "name": "flickystream.mov",
+    "url": "https://flickystream.mov/",
+    "site": "flickystream.mov",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=flickystream.mov&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
