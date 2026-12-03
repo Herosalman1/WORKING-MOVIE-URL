@@ -952,5 +952,15 @@
     "logo": "https://cinejoy.pk/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286170359,
+    "name": "arrowtv.net",
+    "url": "https://arrowtv.net/",
+    "site": "arrowtv.net",
+    "customLogo": "",
+    "logo": "https://arrowtv.net/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
