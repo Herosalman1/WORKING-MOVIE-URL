@@ -792,5 +792,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=flixer.gd&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285047583,
+    "name": "flixer.cx",
+    "url": "https://flixer.cx/",
+    "site": "flixer.cx",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=flixer.cx&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
