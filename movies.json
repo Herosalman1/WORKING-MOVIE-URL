@@ -1256,5 +1256,15 @@
     "logo": "https://kdesa.stream/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309831595,
+    "name": "kdesa.app",
+    "url": "https://kdesa.app/",
+    "site": "kdesa.app",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/kdesa.app.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
