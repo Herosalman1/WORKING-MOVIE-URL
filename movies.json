@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796280478331,
+    "name": "svstream.cc",
+    "url": "https://svstream.cc/#/",
+    "site": "svstream.cc",
+    "customLogo": "https://svstream.cc/favicon.ico",
+    "logo": "https://svstream.cc/favicon.ico",
+    "pinned": true,
+    "pinnedAt": 1796280889814
+  },
+  {
     "id": 1796276382610,
     "name": "100+ movie url link's",
     "url": "https://fmhy.net/video",
@@ -438,7 +448,7 @@
     "name": "shrooms.llc",
     "url": "https://shrooms.llc/",
     "site": "shrooms.llc",
-    "customLogo": "",
+    "customLogo": "https://shrooms.llc/favicon.ico",
     "logo": "https://shrooms.llc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -448,7 +458,7 @@
     "name": "zenox.lol",
     "url": "https://zenox.lol/",
     "site": "zenox.lol",
-    "customLogo": "",
+    "customLogo": "https://zenox.lol/favicon.ico",
     "logo": "https://zenox.lol/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -458,7 +468,7 @@
     "name": "daoban.lol",
     "url": "https://daoban.lol/movies",
     "site": "daoban.lol",
-    "customLogo": "",
+    "customLogo": "https://daoban.lol/favicon.ico",
     "logo": "https://daoban.lol/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -488,18 +498,18 @@
     "name": "moonflix.website",
     "url": "https://moonflix.website/browse",
     "site": "moonflix.website",
-    "customLogo": "",
+    "customLogo": "https://moonflix.website/favicon.ico",
     "logo": "https://moonflix.website/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   },
   {
-    "id": 1796280478331,
-    "name": "svstream.cc",
-    "url": "https://svstream.cc/#/",
-    "site": "svstream.cc",
+    "id": 1796280956307,
+    "name": "diostream.cc",
+    "url": "https://diostream.cc/",
+    "site": "diostream.cc",
     "customLogo": "",
-    "logo": "https://svstream.cc/favicon.ico",
+    "logo": "https://diostream.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
