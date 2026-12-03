@@ -532,5 +532,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=moviebite.org&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796281333576,
+    "name": "koddo.to",
+    "url": "https://koddo.to/en",
+    "site": "koddo.to",
+    "customLogo": "",
+    "logo": "https://koddo.to/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
