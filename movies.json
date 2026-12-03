@@ -752,5 +752,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=dulo.mov&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285002388,
+    "name": "ghostflix.st",
+    "url": "https://ghostflix.st/",
+    "site": "ghostflix.st",
+    "customLogo": "",
+    "logo": "https://ghostflix.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
