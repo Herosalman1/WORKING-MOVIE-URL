@@ -578,8 +578,18 @@
     "name": "m-zone.cc",
     "url": "https://m-zone.cc/",
     "site": "m-zone.cc",
-    "customLogo": "",
+    "customLogo": "https://m-zone.cc/favicon.ico",
     "logo": "https://m-zone.cc/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796283380347,
+    "name": "bingr.st",
+    "url": "https://bingr.st/home",
+    "site": "bingr.st",
+    "customLogo": "",
+    "logo": "https://bingr.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
