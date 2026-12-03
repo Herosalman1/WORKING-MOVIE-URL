@@ -1226,5 +1226,15 @@
     "logo": "https://streamwatch.online/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309158529,
+    "name": "pstream.site",
+    "url": "https://pstream.site/",
+    "site": "pstream.site",
+    "customLogo": "",
+    "logo": "https://pstream.site/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
