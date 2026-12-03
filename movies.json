@@ -1032,5 +1032,15 @@
     "logo": "https://flystream.net/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286542515,
+    "name": "flystream.pk",
+    "url": "https://flystream.pk/",
+    "site": "flystream.pk",
+    "customLogo": "",
+    "logo": "https://flystream.pk/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
