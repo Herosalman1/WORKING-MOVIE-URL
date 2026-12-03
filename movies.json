@@ -1316,5 +1316,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=cno.to&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796310393316,
+    "name": "beta.cno.to",
+    "url": "https://beta.cno.to/",
+    "site": "cno.to",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=cno.to&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
