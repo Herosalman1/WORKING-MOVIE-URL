@@ -862,5 +862,15 @@
     "logo": "https://popcornmovies.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285814472,
+    "name": "bingebox.st",
+    "url": "https://bingebox.st/",
+    "site": "bingebox.st",
+    "customLogo": "",
+    "logo": "https://bingebox.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
