@@ -1216,5 +1216,15 @@
     "pinnedAt": null,
     "logo": "https://www.google.com/s2/favicons?domain=nxsha.app&sz=64",
     "customLogo": ""
+  },
+  {
+    "id": 1796309152252,
+    "name": "streamwatch.online",
+    "url": "https://streamwatch.online/",
+    "site": "streamwatch.online",
+    "customLogo": "",
+    "logo": "https://streamwatch.online/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
