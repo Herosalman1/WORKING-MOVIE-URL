@@ -912,5 +912,15 @@
     "logo": "https://7shows.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286029662,
+    "name": "vumeto.live",
+    "url": "https://vumeto.live/",
+    "site": "vumeto.live",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=vumeto.live&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
