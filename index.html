@@ -34,6 +34,18 @@
         }
         body::-webkit-scrollbar { display: none; }
 
+        /* PREVENT BROWSER AUTOFILL WHITE BOX */
+        input:-webkit-autofill,
+        input:-webkit-autofill:hover,
+        input:-webkit-autofill:focus,
+        input:-webkit-autofill:active {
+            -webkit-box-shadow: 0 0 0 1000px #080b11 inset !important;
+            box-shadow: 0 0 0 1000px #080b11 inset !important;
+            -webkit-text-fill-color: #ffffff !important;
+            caret-color: #ffffff !important;
+            transition: background-color 999999s ease-in-out 0s;
+        }
+
         /* MAIN SIGNATURE PORTAL FRAME */
         .portal-frame {
             width: 100%;
@@ -571,14 +583,14 @@
     <!-- SABSE UPER ADD LINK INPUT BAR -->
     <div class="top-add-strip">
         <div class="add-row">
-            <input type="text" id="urlInput" class="vip-input" placeholder="Paste movie / site / iframe link here or search..." oninput="handleTopInput()" onpaste="setTimeout(handleTopInput, 40)" onkeydown="if(event.key==='Enter') saveMovieLink()">
+            <input type="text" id="urlInput" class="vip-input" autocomplete="off" spellcheck="false" placeholder="Paste movie / site / iframe link here or search..." oninput="handleTopInput()" onpaste="setTimeout(handleTopInput, 40)" onkeydown="if(event.key==='Enter') saveMovieLink()">
             <button class="btn-save-top" onclick="saveMovieLink()">
                 <i class="fa-solid fa-floppy-disk"></i> SAVE
             </button>
         </div>
         <div class="auto-name-line" id="autoNameLine">
             <span><i class="fa-solid fa-wand-magic-sparkles"></i> AUTO NAME:</span>
-            <input type="text" id="nameInput" placeholder="Movie title...">
+            <input type="text" id="nameInput" autocomplete="off" spellcheck="false" placeholder="Movie title...">
         </div>
     </div>
 
@@ -595,7 +607,7 @@
         </div>
         <div class="edit-field">
             <label for="savePassInput">PASSWORD (VALID FOR 24 HOURS)</label>
-            <input type="password" id="savePassInput" placeholder="Enter password..." oninput="document.getElementById('passErrorMsg').classList.remove('show')" onkeydown="if(event.key==='Enter') submitSavePassword()">
+            <input type="password" id="savePassInput" autocomplete="new-password" placeholder="Enter password..." oninput="document.getElementById('passErrorMsg').classList.remove('show')" onkeydown="if(event.key==='Enter') submitSavePassword()">
             <span class="pass-error-msg" id="passErrorMsg">Wrong password! Entry save nahi hogi.</span>
         </div>
         <div class="edit-modal-actions">
@@ -614,11 +626,11 @@
         </div>
         <div class="edit-field">
             <label for="editNameInput">NAME</label>
-            <input type="text" id="editNameInput" placeholder="Movie / Site name..." onkeydown="if(event.key==='Enter') submitEditMovie()">
+            <input type="text" id="editNameInput" autocomplete="off" spellcheck="false" placeholder="Movie / Site name..." onkeydown="if(event.key==='Enter') submitEditMovie()">
         </div>
         <div class="edit-field">
             <label for="editUrlInput">URL</label>
-            <input type="url" id="editUrlInput" placeholder="https://..." onkeydown="if(event.key==='Enter') submitEditMovie()">
+            <input type="url" id="editUrlInput" autocomplete="off" spellcheck="false" placeholder="https://..." onkeydown="if(event.key==='Enter') submitEditMovie()">
         </div>
         <div class="edit-modal-actions">
             <button class="btn-edit-cancel" onclick="closeEditModal()">CANCEL</button>
