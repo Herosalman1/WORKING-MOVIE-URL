@@ -1152,5 +1152,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/bistravin.com.np.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796294763614,
+    "name": "cineby.ninja",
+    "url": "https://cineby.ninja/",
+    "site": "cineby.ninja",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=cineby.ninja&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
