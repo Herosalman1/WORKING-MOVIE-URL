@@ -726,15 +726,13 @@
             if (isPinned) {
                 moviesList.unshift(updatedObj);
             } else {
-                const firstUnpinned = moviesList.findIndex(m => !m.pinned);
-                if (firstUnpinned === -1) moviesList.push(updatedObj);
-                else moviesList.splice(firstUnpinned, 0, updatedObj);
+                // Updated unpinned link goes to the very end
+                moviesList.push(updatedObj);
             }
         } else {
+            // New link always goes to the very end
             const newObj = { id: Date.now(), name: title, url, site, pinned: false, pinnedAt: null };
-            const firstUnpinned = moviesList.findIndex(m => !m.pinned);
-            if (firstUnpinned === -1) moviesList.push(newObj);
-            else moviesList.splice(firstUnpinned, 0, newObj);
+            moviesList.push(newObj);
         }
 
         urlEl.value = "";
@@ -758,9 +756,8 @@
         if (item.pinned) {
             moviesList.unshift(item);
         } else {
-            const firstUnpinned = moviesList.findIndex(m => !m.pinned);
-            if (firstUnpinned === -1) moviesList.push(item);
-            else moviesList.splice(firstUnpinned, 0, item);
+            // Unpinned item goes to the end of the list
+            moviesList.push(item);
         }
 
         renderMovies();
