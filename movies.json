@@ -1012,5 +1012,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=sinya.st&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286448083,
+    "name": "cinelite.xyz",
+    "url": "https://cinelite.xyz/",
+    "site": "cinelite.xyz",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=cinelite.xyz&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
