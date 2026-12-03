@@ -882,5 +882,15 @@
     "logo": "https://catflix.mov/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285944911,
+    "name": "7movies.ws",
+    "url": "https://7movies.ws/",
+    "site": "7movies.ws",
+    "customLogo": "",
+    "logo": "https://7movies.ws/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
