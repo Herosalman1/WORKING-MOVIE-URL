@@ -1306,5 +1306,15 @@
     "logo": "https://basement.rest/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796310076733,
+    "name": "cno.to",
+    "url": "https://cno.to/",
+    "site": "cno.to",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=cno.to&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
