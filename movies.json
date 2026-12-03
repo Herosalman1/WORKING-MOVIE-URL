@@ -1132,5 +1132,15 @@
     "logo": "https://dvdeez.top/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796288339124,
+    "name": "1tube.org",
+    "url": "https://www.1tube.org/torrent",
+    "site": "1tube.org",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=1tube.org&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
