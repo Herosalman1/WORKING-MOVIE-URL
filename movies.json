@@ -1266,5 +1266,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/kdesa.app.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309849292,
+    "name": "aether.st",
+    "url": "https://aether.st/",
+    "site": "aether.st",
+    "customLogo": "",
+    "logo": "https://aether.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
