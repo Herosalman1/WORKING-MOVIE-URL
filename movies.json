@@ -1276,5 +1276,15 @@
     "logo": "https://aether.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309924946,
+    "name": "aether.cx",
+    "url": "https://aether.cx/",
+    "site": "aether.cx",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=aether.cx&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
