@@ -982,5 +982,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=flikhub.net&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286354041,
+    "name": "vivarium.st",
+    "url": "https://vivarium.st/",
+    "site": "vivarium.st",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=vivarium.st&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
