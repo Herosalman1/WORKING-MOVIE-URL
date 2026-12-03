@@ -588,7 +588,7 @@
     "name": "bingr.st",
     "url": "https://bingr.st/home",
     "site": "bingr.st",
-    "customLogo": "",
+    "customLogo": "https://bingr.st/favicon.ico",
     "logo": "https://bingr.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -598,7 +598,7 @@
     "name": "lightflix.app",
     "url": "https://lightflix.app/",
     "site": "lightflix.app",
-    "customLogo": "",
+    "customLogo": "https://lightflix.app/favicon.ico",
     "logo": "https://lightflix.app/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -618,7 +618,7 @@
     "name": "sleepy.lat",
     "url": "https://sleepy.lat/",
     "site": "sleepy.lat",
-    "customLogo": "",
+    "customLogo": "https://sleepy.lat/favicon.ico",
     "logo": "https://sleepy.lat/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -664,16 +664,6 @@
     "pinnedAt": null
   },
   {
-    "id": 1796283976862,
-    "name": "chillflix.lol",
-    "url": "https://chillflix.lol/",
-    "site": "chillflix.lol",
-    "customLogo": "",
-    "logo": "https://www.google.com/s2/favicons?domain=chillflix.lol&sz=128",
-    "pinned": false,
-    "pinnedAt": null
-  },
-  {
     "id": 1796284387821,
     "name": "way2movies.vip",
     "url": "https://way2movies.vip/",
@@ -700,6 +690,16 @@
     "site": "way2movies.live",
     "customLogo": "",
     "logo": "https://icons.duckduckgo.com/ip3/beta.way2movies.live.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796283976862,
+    "name": "chillflix.lol",
+    "url": "https://www.chillflix.lol/",
+    "site": "chillflix.lol",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=chillflix.lol&sz=128",
     "pinned": false,
     "pinnedAt": null
   }
