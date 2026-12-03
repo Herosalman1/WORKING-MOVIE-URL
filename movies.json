@@ -1236,5 +1236,15 @@
     "logo": "https://pstream.site/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796309422548,
+    "name": "fmfau.com",
+    "url": "https://fmfau.com/",
+    "site": "fmfau.com",
+    "customLogo": "",
+    "logo": "https://fmfau.com/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
