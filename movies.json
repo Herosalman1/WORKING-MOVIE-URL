@@ -972,5 +972,15 @@
     "logo": "https://www.cinezo.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286212992,
+    "name": "flikhub.net",
+    "url": "https://www.flikhub.net/",
+    "site": "flikhub.net",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=flikhub.net&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
