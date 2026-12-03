@@ -772,5 +772,15 @@
     "logo": "https://redflix.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285023306,
+    "name": "redflix.ac",
+    "url": "https://redflix.ac/",
+    "site": "redflix.ac",
+    "customLogo": "",
+    "logo": "https://redflix.ac/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
