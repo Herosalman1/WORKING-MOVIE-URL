@@ -482,5 +482,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=cinema.army&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796279903692,
+    "name": "moonflix.website",
+    "url": "https://moonflix.website/browse",
+    "site": "moonflix.website",
+    "customLogo": "",
+    "logo": "https://moonflix.website/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
