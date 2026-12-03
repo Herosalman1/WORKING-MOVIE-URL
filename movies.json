@@ -872,5 +872,15 @@
     "logo": "https://bingebox.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285875955,
+    "name": "catflix.mov",
+    "url": "https://catflix.mov/",
+    "site": "catflix.mov",
+    "customLogo": "",
+    "logo": "https://catflix.mov/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
