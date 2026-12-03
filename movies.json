@@ -962,5 +962,15 @@
     "logo": "https://arrowtv.net/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286204917,
+    "name": "cinezo.st",
+    "url": "https://www.cinezo.st/",
+    "site": "cinezo.st",
+    "customLogo": "",
+    "logo": "https://www.cinezo.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
