@@ -728,7 +728,7 @@
     "name": "bingebang.sx",
     "url": "https://bingebang.sx/",
     "site": "bingebang.sx",
-    "customLogo": "",
+    "customLogo": "https://bingebang.sx/favicon.ico",
     "logo": "https://bingebang.sx/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -738,7 +738,7 @@
     "name": "spacedom.live",
     "url": "https://spacedom.live/",
     "site": "spacedom.live",
-    "customLogo": "",
+    "customLogo": "https://spacedom.live/favicon.ico",
     "logo": "https://spacedom.live/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -758,7 +758,7 @@
     "name": "ghostflix.st",
     "url": "https://ghostflix.st/",
     "site": "ghostflix.st",
-    "customLogo": "",
+    "customLogo": "https://ghostflix.st/favicon.ico",
     "logo": "https://ghostflix.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -768,7 +768,7 @@
     "name": "redflix.st",
     "url": "https://redflix.st/",
     "site": "redflix.st",
-    "customLogo": "",
+    "customLogo": "https://redflix.st/favicon.ico",
     "logo": "https://redflix.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -778,7 +778,7 @@
     "name": "redflix.ac",
     "url": "https://redflix.ac/",
     "site": "redflix.ac",
-    "customLogo": "",
+    "customLogo": "https://redflix.ac/favicon.ico",
     "logo": "https://redflix.ac/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -808,7 +808,7 @@
     "name": "hexa.su",
     "url": "https://hexa.su/",
     "site": "hexa.su",
-    "customLogo": "",
+    "customLogo": "https://hexa.su/favicon.ico",
     "logo": "https://hexa.su/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -818,7 +818,7 @@
     "name": "shuttletv.pk",
     "url": "https://shuttletv.pk/",
     "site": "shuttletv.pk",
-    "customLogo": "",
+    "customLogo": "https://shuttletv.pk/favicon.ico",
     "logo": "https://shuttletv.pk/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -830,6 +830,16 @@
     "site": "shuttletv.me",
     "customLogo": "",
     "logo": "https://www.google.com/s2/favicons?domain=shuttletv.me&sz=128",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796285686326,
+    "name": "atlantic.bz",
+    "url": "https://atlantic.bz/",
+    "site": "atlantic.bz",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=atlantic.bz&sz=128",
     "pinned": false,
     "pinnedAt": null
   }
