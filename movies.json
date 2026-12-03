@@ -452,5 +452,15 @@
     "logo": "https://zenox.lol/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796279014761,
+    "name": "daoban.lol",
+    "url": "https://daoban.lol/movies",
+    "site": "daoban.lol",
+    "customLogo": "",
+    "logo": "https://daoban.lol/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
