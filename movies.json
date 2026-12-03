@@ -652,5 +652,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=rivestream.pro&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796283914455,
+    "name": "way2movies.live",
+    "url": "https://way2movies.live/",
+    "site": "way2movies.live",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/way2movies.live.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
