@@ -442,5 +442,15 @@
     "logo": "https://shrooms.llc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796278765834,
+    "name": "zenox.lol",
+    "url": "https://zenox.lol/",
+    "site": "zenox.lol",
+    "customLogo": "",
+    "logo": "https://zenox.lol/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
