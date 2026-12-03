@@ -1192,5 +1192,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=popcornflix.boats&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796295397973,
+    "name": "nmovies.app",
+    "url": "https://nmovies.app/",
+    "site": "nmovies.app",
+    "customLogo": "",
+    "logo": "https://nmovies.app/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
