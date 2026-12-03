@@ -702,5 +702,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=chillflix.lol&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284456385,
+    "name": "toflix.co",
+    "url": "https://toflix.co/",
+    "site": "toflix.co",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/toflix.co.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
