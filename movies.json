@@ -682,5 +682,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/way2movies.vip.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284399431,
+    "name": "old.way2movies.vip",
+    "url": "https://old.way2movies.vip/",
+    "site": "way2movies.vip",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/old.way2movies.vip.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
