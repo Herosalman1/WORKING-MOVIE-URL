@@ -425,7 +425,7 @@
             transform: scale(1.03);
         }
 
-        /* EDIT MODAL (NAME + URL BOTH) */
+        /* EDIT MODAL (NAME + URL BOTH) & PASSWORD MODAL */
         .edit-modal-backdrop {
             position: fixed;
             inset: 0;
@@ -502,6 +502,15 @@
             outline: none;
             border-color: #ff003c;
         }
+        .pass-error-msg {
+            display: none;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #ff2a5f;
+        }
+        .pass-error-msg.show {
+            display: block;
+        }
         .edit-modal-actions {
             display: flex;
             justify-content: flex-end;
@@ -577,6 +586,25 @@
     <div class="portal-body" id="moviesContainer"></div>
 </div>
 
+<!-- PASSWORD POPUP MODAL -->
+<div class="edit-modal-backdrop" id="passModal" onclick="if(event.target === this) closePassModal()">
+    <div class="edit-modal-box">
+        <div class="edit-modal-header">
+            <span><i class="fa-solid fa-lock" style="color:#ff2a5f; margin-right:6px;"></i>ENTER SAVE PASSWORD</span>
+            <button class="edit-modal-close" onclick="closePassModal()" title="Close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="edit-field">
+            <label for="savePassInput">PASSWORD (VALID FOR 24 HOURS)</label>
+            <input type="password" id="savePassInput" placeholder="Enter password..." oninput="document.getElementById('passErrorMsg').classList.remove('show')" onkeydown="if(event.key==='Enter') submitSavePassword()">
+            <span class="pass-error-msg" id="passErrorMsg">Wrong password! Entry save nahi hogi.</span>
+        </div>
+        <div class="edit-modal-actions">
+            <button class="btn-edit-cancel" onclick="closePassModal()">CANCEL</button>
+            <button class="btn-edit-save" onclick="submitSavePassword()"><i class="fa-solid fa-unlock"></i> UNLOCK & SAVE</button>
+        </div>
+    </div>
+</div>
+
 <!-- EDIT NAME & URL MODAL -->
 <div class="edit-modal-backdrop" id="editModal" onclick="if(event.target === this) closeEditModal()">
     <div class="edit-modal-box">
@@ -608,12 +636,67 @@
     const FILE_PATH = "movies.json";
     const BACKUP_KEY = "cinevault_working_movie_url_backup";
 
+    // 24-Hour Save Password Config
+    const SAVE_PASS = "Herosalman_929";
+    const PASS_AUTH_KEY = "cinevault_save_auth_expiry";
+    const PASS_DURATION_MS = 24 * 60 * 60 * 1000;
+
     let moviesList = [];
     let fileSha = null;
     let statusResetTimer = null;
     let editingMovieId = null;
+    let pendingSaveAction = null;
 
     window.addEventListener('DOMContentLoaded', loadFromGitHub);
+
+    function hasValidSaveAuth() {
+        try {
+            const expiry = Number(localStorage.getItem(PASS_AUTH_KEY) || "0");
+            if (expiry > Date.now()) {
+                return true;
+            }
+            localStorage.removeItem(PASS_AUTH_KEY);
+            return false;
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function grant24HourSaveAuth() {
+        try {
+            localStorage.setItem(PASS_AUTH_KEY, String(Date.now() + PASS_DURATION_MS));
+        } catch (e) {}
+    }
+
+    function openPassModal(onSuccessCallback) {
+        pendingSaveAction = onSuccessCallback;
+        const input = document.getElementById('savePassInput');
+        const err = document.getElementById('passErrorMsg');
+        input.value = "";
+        err.classList.remove('show');
+        document.getElementById('passModal').classList.add('show');
+        setTimeout(() => input.focus(), 30);
+    }
+
+    function closePassModal() {
+        pendingSaveAction = null;
+        document.getElementById('savePassInput').value = "";
+        document.getElementById('passErrorMsg').classList.remove('show');
+        document.getElementById('passModal').classList.remove('show');
+    }
+
+    function submitSavePassword() {
+        const entered = document.getElementById('savePassInput').value;
+        const err = document.getElementById('passErrorMsg');
+        if (entered === SAVE_PASS) {
+            grant24HourSaveAuth();
+            const cb = pendingSaveAction;
+            closePassModal();
+            if (typeof cb === 'function') cb();
+        } else {
+            err.classList.add('show');
+        }
+    }
 
     function decodeHtmlEntities(str) {
         if (!str) return "";
@@ -965,7 +1048,7 @@
         }
     }
 
-    async function saveMovieLink() {
+    async function executeSaveMovieLink() {
         const urlEl = document.getElementById('urlInput');
         const nameEl = document.getElementById('nameInput');
         const rawInput = urlEl.value.trim();
@@ -1033,6 +1116,22 @@
             renderMovies();
         }
         saveToGitHub(existingIndex !== -1 ? `Replaced: ${title}` : `Added: ${title}`, false);
+    }
+
+    function saveMovieLink() {
+        const rawInput = document.getElementById('urlInput').value.trim();
+        const { url } = parseEmbedOrUrl(rawInput);
+        if (!url || (!url.startsWith('http://') && !url.startsWith('https://'))) {
+            return;
+        }
+
+        if (hasValidSaveAuth()) {
+            executeSaveMovieLink();
+        } else {
+            openPassModal(() => {
+                executeSaveMovieLink();
+            });
+        }
     }
 
     async function togglePin(id) {
