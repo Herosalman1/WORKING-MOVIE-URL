@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796321665972,
+    "name": "sizzlepedia.in",
+    "url": "https://sizzlepedia.in/",
+    "site": "sizzlepedia.in",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=sizzlepedia.in&sz=128",
+    "pinned": true,
+    "pinnedAt": 1796321669061
+  },
+  {
     "id": 1796044315656,
     "name": "screenscape.me",
     "url": "https://screenscape.me/",
@@ -1344,16 +1354,6 @@
     "site": "movierulzz.asia",
     "customLogo": "https://movierulzz.asia/favicon.ico",
     "logo": "https://movierulzz.asia/favicon.ico",
-    "pinned": false,
-    "pinnedAt": null
-  },
-  {
-    "id": 1796321665972,
-    "name": "sizzlepedia.in",
-    "url": "https://sizzlepedia.in/",
-    "site": "sizzlepedia.in",
-    "customLogo": "",
-    "logo": "https://www.google.com/s2/favicons?domain=sizzlepedia.in&sz=128",
     "pinned": false,
     "pinnedAt": null
   }
