@@ -642,5 +642,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/rivestream.st.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796283903227,
+    "name": "rivestream.pro",
+    "url": "https://rivestream.pro/",
+    "site": "rivestream.pro",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=rivestream.pro&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
