@@ -1202,5 +1202,15 @@
     "logo": "https://nmovies.app/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796295534783,
+    "name": "123-movies.best",
+    "url": "https://123-movies.best/",
+    "site": "123-movies.best",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/123-movies.best.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
