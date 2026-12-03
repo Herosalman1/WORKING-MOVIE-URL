@@ -6,7 +6,8 @@
     "site": "fmhy.net",
     "pinned": true,
     "pinnedAt": 1796276396118,
-    "logo": "https://www.google.com/s2/favicons?domain=fmhy.net&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=fmhy.net&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044120996,
@@ -15,25 +16,28 @@
     "site": "freekz.to",
     "pinned": true,
     "pinnedAt": 1796276262316,
-    "logo": "https://www.google.com/s2/favicons?domain=freekz.to&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=freekz.to&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044193938,
     "name": "web.nxsha.app",
-    "url": "https://web.nxsha.app",
+    "url": "https://web.nxsha.app/",
     "site": "nxsha.app",
     "pinned": true,
     "pinnedAt": 1796230923654,
-    "logo": "https://www.google.com/s2/favicons?domain=nxsha.app&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=nxsha.app&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796023063911,
     "name": "7REELS",
-    "url": "https://7reels.cc",
+    "url": "https://7reels.cc/",
     "site": "7reels.cc",
     "pinned": true,
     "pinnedAt": 1796229678072,
-    "logo": "https://www.google.com/s2/favicons?domain=7reels.cc&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=7reels.cc&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796027688270,
@@ -42,7 +46,8 @@
     "site": "4movie.in",
     "pinned": true,
     "pinnedAt": 1796229673246,
-    "logo": "https://www.google.com/s2/favicons?domain=4movie.in&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=4movie.in&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044141829,
@@ -51,7 +56,8 @@
     "site": "duckdns.org",
     "pinned": true,
     "pinnedAt": 1796225382204,
-    "logo": "https://www.google.com/s2/favicons?domain=duckdns.org&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=duckdns.org&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044426120,
@@ -60,308 +66,352 @@
     "site": "shemaroome.com",
     "pinned": false,
     "pinnedAt": null,
-    "logo": "https://www.google.com/s2/favicons?domain=shemaroome.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=shemaroome.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044416692,
     "name": "hindivid.com",
     "url": "https://hindivid.com/movies/bahubali-the-epic/",
     "site": "hindivid.com",
-    "logo": "https://www.google.com/s2/favicons?domain=hindivid.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=hindivid.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044407264,
     "name": "guys.freeforall.dev",
     "url": "https://guys.freeforall.dev/?utm_source=sp_auto_dm",
     "site": "freeforall.dev",
-    "logo": "https://www.google.com/s2/favicons?domain=freeforall.dev&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=freeforall.dev&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044398092,
     "name": "videodownloader.site",
     "url": "https://videodownloader.site/?utm_source=movieboxco&q=Tangled%3A+The+Series+%5BHindi%5D",
     "site": "videodownloader.site",
-    "logo": "https://www.google.com/s2/favicons?domain=videodownloader.site&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=videodownloader.site&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044388530,
     "name": "movieuniverse.skin",
     "url": "https://movieuniverse.skin/latest",
     "site": "movieuniverse.skin",
-    "logo": "https://www.google.com/s2/favicons?domain=movieuniverse.skin&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=movieuniverse.skin&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044379308,
     "name": "123movies.digital",
     "url": "https://123movies.digital/movies/page/2?country=india",
     "site": "123movies.digital",
-    "logo": "https://www.google.com/s2/favicons?domain=123movies.digital&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=123movies.digital&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044369398,
     "name": "themoviesflix.xin",
-    "url": "https://themoviesflix.xin",
+    "url": "https://themoviesflix.xin/",
     "site": "themoviesflix.xin",
-    "logo": "https://www.google.com/s2/favicons?domain=themoviesflix.xin&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=themoviesflix.xin&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044359332,
     "name": "filmyzilla.org.in",
-    "url": "https://filmyzilla.org.in",
+    "url": "https://filmyzilla.org.in/",
     "site": "org.in",
-    "logo": "https://www.google.com/s2/favicons?domain=org.in&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=org.in&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044350494,
     "name": "bolly4u.fly",
     "url": "https://bolly4u.fly/gunmaaster-g9-2026-hindi-movie-download-hdtc/",
     "site": "bolly4u.fly",
-    "logo": "https://www.google.com/s2/favicons?domain=bolly4u.fly&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=bolly4u.fly&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044340968,
     "name": "bilibili.com",
     "url": "https://www.bilibili.com/en?spm_id_from=333.788.0.0",
     "site": "bilibili.com",
-    "logo": "https://www.google.com/s2/favicons?domain=bilibili.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=bilibili.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044329330,
     "name": "novahd.cc",
     "url": "https://novahd.cc/search?q=GUNMAASTER",
     "site": "novahd.cc",
-    "logo": "https://www.google.com/s2/favicons?domain=novahd.cc&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=novahd.cc&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044315656,
     "name": "screenscape.me",
-    "url": "https://screenscape.me",
+    "url": "https://screenscape.me/",
     "site": "screenscape.me",
-    "logo": "https://www.google.com/s2/favicons?domain=screenscape.me&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=screenscape.me&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044302838,
     "name": "3eyedraven.watch",
-    "url": "https://3eyedraven.watch",
+    "url": "https://3eyedraven.watch/",
     "site": "3eyedraven.watch",
-    "logo": "https://www.google.com/s2/favicons?domain=3eyedraven.watch&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=3eyedraven.watch&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044292490,
     "name": "cineruv.website",
     "url": "https://cineruv.website/movies",
     "site": "cineruv.website",
-    "logo": "https://www.google.com/s2/favicons?domain=cineruv.website&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=cineruv.website&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044183548,
     "name": "tonitrus.online",
     "url": "https://tonitrus.online/movies/4fa873b3-9fa3-40be-9a5a-ba80003a3c4e/the-odyssey",
     "site": "tonitrus.online",
-    "logo": "https://www.google.com/s2/favicons?domain=tonitrus.online&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=tonitrus.online&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044173128,
     "name": "pflix.net",
-    "url": "https://pflix.net",
+    "url": "https://pflix.net/",
     "site": "pflix.net",
-    "logo": "https://www.google.com/s2/favicons?domain=pflix.net&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=pflix.net&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044162638,
     "name": "plyx.cc",
     "url": "https://plyx.cc/title/movie/1510775",
     "site": "plyx.cc",
-    "logo": "https://www.google.com/s2/favicons?domain=plyx.cc&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=plyx.cc&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044152940,
     "name": "driftly.live",
     "url": "https://driftly.live/title/movie/1185344",
     "site": "driftly.live",
-    "logo": "https://www.google.com/s2/favicons?domain=driftly.live&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=driftly.live&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044131528,
     "name": "rivo.st",
     "url": "https://rivo.st/movie/1595124-steps",
     "site": "rivo.st",
-    "logo": "https://www.google.com/s2/favicons?domain=rivo.st&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=rivo.st&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044110640,
     "name": "one.1cinevood.beer",
-    "url": "https://one.1cinevood.beer",
+    "url": "https://one.1cinevood.beer/",
     "site": "1cinevood.beer",
-    "logo": "https://www.google.com/s2/favicons?domain=1cinevood.beer&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=1cinevood.beer&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044101202,
     "name": "filmyzilla80.com",
-    "url": "https://www.filmyzilla80.com",
+    "url": "https://www.filmyzilla80.com/",
     "site": "filmyzilla80.com",
-    "logo": "https://www.google.com/s2/favicons?domain=filmyzilla80.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=filmyzilla80.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044093148,
     "name": "new1.moviesdrive.cyou",
     "url": "https://new1.moviesdrive.cyou/?utm=2",
     "site": "moviesdrive.cyou",
-    "logo": "https://www.google.com/s2/favicons?domain=moviesdrive.cyou&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=moviesdrive.cyou&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044084414,
     "name": "net52.cc",
     "url": "https://net52.cc/pv/",
     "site": "net52.cc",
-    "logo": "https://www.google.com/s2/favicons?domain=net52.cc&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=net52.cc&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044077025,
     "name": "111.90.159.132",
     "url": "https://111.90.159.132/year/2026/",
     "site": "159.132",
-    "logo": "https://www.google.com/s2/favicons?domain=159.132&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=159.132&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044069154,
     "name": "toonplayer.in",
     "url": "https://www.toonplayer.in/browse",
     "site": "toonplayer.in",
-    "logo": "https://www.google.com/s2/favicons?domain=toonplayer.in&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=toonplayer.in&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044057257,
     "name": "ww1.hair",
     "url": "https://ww1.hair/sflix/",
     "site": "ww1.hair",
-    "logo": "https://www.google.com/s2/favicons?domain=ww1.hair&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=ww1.hair&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796044048303,
     "name": "uflix.to",
     "url": "https://uflix.to/movies",
     "site": "uflix.to",
-    "logo": "https://www.google.com/s2/favicons?domain=uflix.to&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=uflix.to&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796043643269,
     "name": "cinetonight.com",
     "url": "https://cinetonight.com/free-movies",
     "site": "cinetonight.com",
-    "logo": "https://www.google.com/s2/favicons?domain=cinetonight.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=cinetonight.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796043627144,
     "name": "khalifamovies.com",
-    "url": "https://khalifamovies.com",
+    "url": "https://khalifamovies.com/",
     "site": "khalifamovies.com",
-    "logo": "https://www.google.com/s2/favicons?domain=khalifamovies.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=khalifamovies.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796043614380,
     "name": "new8.movies4u.garden",
-    "url": "https://new8.movies4u.garden",
+    "url": "https://new8.movies4u.garden/",
     "site": "movies4u.garden",
-    "logo": "https://www.google.com/s2/favicons?domain=movies4u.garden&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=movies4u.garden&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796043449506,
     "name": "watch.tabsix.in",
     "url": "https://watch.tabsix.in/index.html",
     "site": "tabsix.in",
-    "logo": "https://www.google.com/s2/favicons?domain=tabsix.in&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=tabsix.in&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796043324838,
     "name": "moviesfree.cv",
     "url": "https://moviesfree.cv/country/india/",
     "site": "moviesfree.cv",
-    "logo": "https://www.google.com/s2/favicons?domain=moviesfree.cv&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=moviesfree.cv&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796043306454,
     "name": "a2movies.online",
     "url": "https://a2movies.online/country/in",
     "site": "a2movies.online",
-    "logo": "https://www.google.com/s2/favicons?domain=a2movies.online&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=a2movies.online&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042144886,
     "name": "Multimovies",
     "url": "https://movies.codes/multimovies/",
     "site": "movies.codes",
-    "logo": "https://www.google.com/s2/favicons?domain=movies.codes&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=movies.codes&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042114810,
     "name": "NEW4-world4ufree",
     "url": "https://new4.world4ufree.watch/",
     "site": "world4ufree.watch",
-    "logo": "https://www.google.com/s2/favicons?domain=world4ufree.watch&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=world4ufree.watch&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042089372,
     "name": "FLAXFER",
     "url": "https://flaxfer.lol/",
     "site": "flaxfer.lol",
-    "logo": "https://www.google.com/s2/favicons?domain=flaxfer.lol&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=flaxfer.lol&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042069502,
     "name": "Netmirror",
     "url": "https://ww1.surf/netmirror/",
     "site": "ww1.surf",
-    "logo": "https://www.google.com/s2/favicons?domain=ww1.surf&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=ww1.surf&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042051658,
     "name": "cinegram",
     "url": "https://cinegram.tv/search-country/India/2",
     "site": "cinegram.tv",
-    "logo": "https://www.google.com/s2/favicons?domain=cinegram.tv&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=cinegram.tv&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042033746,
     "name": "movieplayer",
     "url": "https://movieplayer.cc/watch/movie/72127?s=3c3dc7bf1a",
     "site": "movieplayer.cc",
-    "logo": "https://www.google.com/s2/favicons?domain=movieplayer.cc&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=movieplayer.cc&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796042021070,
     "name": "NIGHTFLIX",
-    "url": "https://nightflix.st",
+    "url": "https://nightflix.st/",
     "site": "nightflix.st",
-    "logo": "https://www.google.com/s2/favicons?domain=nightflix.st&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=nightflix.st&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796041976254,
     "name": "MOVIES4U",
-    "url": "https://movies4u.et",
+    "url": "https://movies4u.et/",
     "site": "movies4u.et",
-    "logo": "https://www.google.com/s2/favicons?domain=movies4u.et&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=movies4u.et&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796041917900,
     "name": "MOVIEWALA",
     "url": "https://moviewala.live/",
     "site": "moviewala.live",
-    "logo": "https://www.google.com/s2/favicons?domain=moviewala.live&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=moviewala.live&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796041882396,
     "name": "HD-HUB-4U",
     "url": "https://new17.hdhub4u.cl/?utm=mn1",
     "site": "hdhub4u.cl",
-    "logo": "https://www.google.com/s2/favicons?domain=hdhub4u.cl&sz=128"
+    "logo": "https://www.google.com/s2/favicons?domain=hdhub4u.cl&sz=128",
+    "customLogo": ""
   },
   {
     "id": 1796029122948,
     "name": "TAROFLIX",
     "url": "https://taroflix.net/",
     "site": "taroflix.net",
-    "logo": "https://www.google.com/s2/favicons?domain=taroflix.net&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=taroflix.net&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796277408447,
@@ -370,7 +420,8 @@
     "site": "zxcstream.com",
     "pinned": false,
     "pinnedAt": null,
-    "logo": "https://www.google.com/s2/favicons?domain=zxcstream.com&sz=64"
+    "logo": "https://www.google.com/s2/favicons?domain=zxcstream.com&sz=64",
+    "customLogo": ""
   },
   {
     "id": 1796027823691,
@@ -378,6 +429,17 @@
     "url": "https://nexa.mov/",
     "site": "nexa.mov",
     "logo": "https://www.google.com/s2/favicons?domain=nexa.mov&sz=64",
+    "pinned": false,
+    "pinnedAt": null,
+    "customLogo": ""
+  },
+  {
+    "id": 1796278677157,
+    "name": "shrooms.llc",
+    "url": "https://shrooms.llc/",
+    "site": "shrooms.llc",
+    "customLogo": "",
+    "logo": "https://shrooms.llc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
