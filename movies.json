@@ -472,5 +472,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/cinetaro.to.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796279457015,
+    "name": "cinema.army",
+    "url": "https://cinema.army/",
+    "site": "cinema.army",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=cinema.army&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
