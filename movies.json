@@ -1326,5 +1326,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=cno.to&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796310399147,
+    "name": "fli.cx",
+    "url": "https://fli.cx/",
+    "site": "fli.cx",
+    "customLogo": "",
+    "logo": "https://fli.cx/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
