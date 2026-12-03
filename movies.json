@@ -742,5 +742,15 @@
     "logo": "https://spacedom.live/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284674210,
+    "name": "dulo.mov",
+    "url": "https://dulo.mov/",
+    "site": "dulo.mov",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=dulo.mov&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
