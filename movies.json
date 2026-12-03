@@ -782,5 +782,15 @@
     "logo": "https://redflix.ac/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796285035280,
+    "name": "flixer.gd",
+    "url": "https://flixer.gd/",
+    "site": "flixer.gd",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=flixer.gd&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
