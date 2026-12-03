@@ -568,8 +568,18 @@
     "name": "thugtv.st",
     "url": "https://thugtv.st/",
     "site": "thugtv.st",
-    "customLogo": "",
+    "customLogo": "https://thugtv.st/favicon.ico",
     "logo": "https://thugtv.st/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796283130744,
+    "name": "m-zone.cc",
+    "url": "https://m-zone.cc/",
+    "site": "m-zone.cc",
+    "customLogo": "",
+    "logo": "https://m-zone.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
