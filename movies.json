@@ -622,5 +622,15 @@
     "logo": "https://sleepy.lat/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796283872599,
+    "name": "rivestream.app",
+    "url": "https://www.rivestream.app/",
+    "site": "rivestream.app",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/rivestream.app.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
