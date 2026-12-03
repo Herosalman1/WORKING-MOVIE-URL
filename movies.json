@@ -1052,5 +1052,15 @@
     "logo": "https://icons.duckduckgo.com/ip3/sweetfox.st.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796286583563,
+    "name": "sweetfox.app",
+    "url": "http://sweetfox.app/",
+    "site": "sweetfox.app",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=sweetfox.app&sz=128",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
