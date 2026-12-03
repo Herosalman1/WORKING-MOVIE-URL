@@ -672,5 +672,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=chillflix.lol&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796284387821,
+    "name": "way2movies.vip",
+    "url": "https://way2movies.vip/",
+    "site": "way2movies.vip",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/way2movies.vip.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
