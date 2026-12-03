@@ -508,7 +508,7 @@
     "name": "diostream.cc",
     "url": "https://diostream.cc/",
     "site": "diostream.cc",
-    "customLogo": "",
+    "customLogo": "https://diostream.cc/favicon.ico",
     "logo": "https://diostream.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -518,7 +518,7 @@
     "name": "nomorflix.cc",
     "url": "https://nomorflix.cc/",
     "site": "nomorflix.cc",
-    "customLogo": "",
+    "customLogo": "https://nomorflix.cc/favicon.ico",
     "logo": "https://nomorflix.cc/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -538,8 +538,18 @@
     "name": "koddo.to",
     "url": "https://koddo.to/en",
     "site": "koddo.to",
-    "customLogo": "",
+    "customLogo": "https://koddo.to/favicon.ico",
     "logo": "https://koddo.to/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796281560587,
+    "name": "movienig.ht",
+    "url": "https://movienig.ht/",
+    "site": "movienig.ht",
+    "customLogo": "",
+    "logo": "https://movienig.ht/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
