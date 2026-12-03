@@ -780,7 +780,22 @@
         }
     }
 
-    function findDuplicateMovie(rawInput) {
+    function extractHostFromAny(str) {
+        const raw = String(str || '').trim().toLowerCase();
+        if (!raw) return "";
+        try {
+            const target = /^https?:\/\//i.test(raw) ? raw : 'https://' + raw.replace(/^\/+/, '');
+            const u = new URL(target);
+            if (u.hostname && u.hostname.includes('.')) {
+                return u.hostname.replace(/^www\./i, '').toLowerCase();
+            }
+        } catch (e) {}
+
+        const match = raw.match(/(?:https?:\/\/)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})/i);
+        return match && match[1] ? match[1].replace(/^www\./i, '').toLowerCase() : "";
+    }
+
+    function findExactDuplicateMovie(rawInput) {
         const { url } = parseEmbedOrUrl(rawInput);
         if (!url || (!url.startsWith('http://') && !url.startsWith('https://'))) {
             return null;
@@ -791,6 +806,60 @@
             normalizeUrl(m.url || '') === norm ||
             String(m.url || '').trim() === trimmedUrl
         ) || null;
+    }
+
+    function matchesSearchQuery(movie, rawInput) {
+        const trimmed = String(rawInput || '').trim();
+        if (!trimmed) return true;
+
+        const qLower = trimmed.toLowerCase();
+        const mName = String(movie.name || '').toLowerCase();
+        const mSite = String(movie.site || '').toLowerCase();
+        const mUrl = String(movie.url || '').toLowerCase();
+
+        const mHost = extractHostFromAny(movie.url) || extractHostFromAny(movie.site) || extractHostFromAny(movie.name);
+        const mRoot = getRootDomain(mHost || mSite).toLowerCase();
+        const mBrand = mRoot.split('.')[0] || '';
+
+        if (
+            mName.includes(qLower) ||
+            mSite.includes(qLower) ||
+            mRoot.includes(qLower) ||
+            (mBrand && mBrand.includes(qLower)) ||
+            (mHost && mHost.includes(qLower)) ||
+            mUrl.includes(qLower)
+        ) {
+            return true;
+        }
+
+        const { url: parsedUrl } = parseEmbedOrUrl(trimmed);
+        const qHost = extractHostFromAny(parsedUrl) || extractHostFromAny(trimmed);
+        const qRoot = getRootDomain(qHost).toLowerCase();
+        const qBrand = qRoot.split('.')[0] || '';
+
+        if (qHost && mHost && (mHost === qHost || mHost.endsWith('.' + qHost) || qHost.endsWith('.' + mHost))) {
+            return true;
+        }
+        if (qRoot && mRoot && (mRoot === qRoot || mRoot.endsWith('.' + qRoot) || qRoot.endsWith('.' + mRoot))) {
+            return true;
+        }
+        if (qHost && (mUrl.includes(qHost) || mSite.includes(qHost) || mName.includes(qHost))) {
+            return true;
+        }
+        if (qRoot && (mUrl.includes(qRoot) || mSite.includes(qRoot) || mName.includes(qRoot))) {
+            return true;
+        }
+        if (qBrand.length >= 2 && (
+            mUrl.includes(qBrand) ||
+            mSite.includes(qBrand) ||
+            mName.includes(qBrand) ||
+            mHost.includes(qBrand) ||
+            mRoot.includes(qBrand)
+        )) {
+            return true;
+        }
+
+        return false;
     }
 
     function setProcessState() {
@@ -972,7 +1041,7 @@
         const { url, explicitName } = parseEmbedOrUrl(rawVal);
 
         if (url.startsWith('http://') || url.startsWith('https://')) {
-            const dup = findDuplicateMovie(rawVal);
+            const dup = findExactDuplicateMovie(rawVal);
             document.getElementById('nameInput').value = (dup && dup.name) || explicitName || extractMovieName(url);
             line.classList.add('show');
         } else {
@@ -1235,7 +1304,6 @@
     function renderMovies() {
         const container = document.getElementById('moviesContainer');
         const rawInput = document.getElementById('urlInput').value.trim();
-        const q = rawInput.toLowerCase();
         document.getElementById('totalCount').textContent = moviesList.length;
 
         const sortedList = [
@@ -1243,21 +1311,15 @@
             ...moviesList.filter(m => !m.pinned)
         ];
 
-        const { url: parsedUrl } = parseEmbedOrUrl(rawInput);
-        const isUrlInput = parsedUrl.startsWith('http://') || parsedUrl.startsWith('https://');
-        const duplicateItem = isUrlInput ? findDuplicateMovie(rawInput) : null;
+        const exactDup = findExactDuplicateMovie(rawInput);
 
         let filtered = [];
-        if (duplicateItem) {
-            filtered = [duplicateItem];
-        } else if (isUrlInput) {
+        if (exactDup) {
+            filtered = [exactDup];
+        } else if (!rawInput) {
             filtered = sortedList;
         } else {
-            filtered = sortedList.filter(m =>
-                (m.name || '').toLowerCase().includes(q) ||
-                (m.site || '').toLowerCase().includes(q) ||
-                (m.url || '').toLowerCase().includes(q)
-            );
+            filtered = sortedList.filter(m => matchesSearchQuery(m, rawInput));
         }
 
         if (filtered.length === 0) {
@@ -1266,9 +1328,8 @@
         }
 
         container.innerHTML = filtered.map((m, i) => {
-            const actualSno = duplicateItem
-                ? (sortedList.findIndex(item => item.id === m.id) + 1)
-                : (i + 1);
+            const actualSno = sortedList.findIndex(item => item.id === m.id) + 1;
+            const displaySno = actualSno > 0 ? actualSno : (i + 1);
             const domain = getRootDomain(m.site || getDomain(m.url));
             const customLogo = m.customLogo || "";
             const logo = m.logo || getPrimaryLogoUrl(domain, m.url, customLogo);
@@ -1279,7 +1340,7 @@
             return `
             <div class="movie-row ${isPinned ? 'pinned-row' : ''}">
                 <div class="row-info">
-                    <span class="sno-badge">${actualSno}</span>
+                    <span class="sno-badge">${displaySno}</span>
                     <div class="site-logo">
                         <img src="${logo}" alt="${domain}" data-fallback-step="0" onload="checkLogoValidity(this, '${safeDomain}', '${safeUrl}', '${safeCustomLogo}')" onerror="handleLogoError(this, '${safeDomain}', '${safeUrl}', '${safeCustomLogo}')">
                     </div>
