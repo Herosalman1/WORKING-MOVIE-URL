@@ -1222,7 +1222,7 @@
     "name": "streamwatch.online",
     "url": "https://streamwatch.online/",
     "site": "streamwatch.online",
-    "customLogo": "",
+    "customLogo": "https://streamwatch.online/favicon.ico",
     "logo": "https://streamwatch.online/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1232,7 +1232,7 @@
     "name": "pstream.site",
     "url": "https://pstream.site/",
     "site": "pstream.site",
-    "customLogo": "",
+    "customLogo": "https://pstream.site/favicon.ico",
     "logo": "https://pstream.site/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1242,7 +1242,7 @@
     "name": "fmfau.com",
     "url": "https://fmfau.com/",
     "site": "fmfau.com",
-    "customLogo": "",
+    "customLogo": "https://fmfau.com/favicon.ico",
     "logo": "https://fmfau.com/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1252,7 +1252,7 @@
     "name": "kdesa.stream",
     "url": "https://kdesa.stream/",
     "site": "kdesa.stream",
-    "customLogo": "",
+    "customLogo": "https://kdesa.stream/favicon.ico",
     "logo": "https://kdesa.stream/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1272,7 +1272,7 @@
     "name": "aether.st",
     "url": "https://aether.st/",
     "site": "aether.st",
-    "customLogo": "",
+    "customLogo": "https://aether.st/favicon.ico",
     "logo": "https://aether.st/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1292,7 +1292,7 @@
     "name": "aether.ist",
     "url": "https://aether.ist/",
     "site": "aether.ist",
-    "customLogo": "",
+    "customLogo": "https://aether.ist/favicon.ico",
     "logo": "https://aether.ist/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1302,7 +1302,7 @@
     "name": "basement.rest",
     "url": "https://basement.rest/",
     "site": "basement.rest",
-    "customLogo": "",
+    "customLogo": "https://basement.rest/favicon.ico",
     "logo": "https://basement.rest/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1332,7 +1332,7 @@
     "name": "fli.cx",
     "url": "https://fli.cx/",
     "site": "fli.cx",
-    "customLogo": "",
+    "customLogo": "https://fli.cx/favicon.ico",
     "logo": "https://fli.cx/favicon.ico",
     "pinned": false,
     "pinnedAt": null
@@ -1342,8 +1342,18 @@
     "name": "movierulzz.asia",
     "url": "https://movierulzz.asia/",
     "site": "movierulzz.asia",
-    "customLogo": "",
+    "customLogo": "https://movierulzz.asia/favicon.ico",
     "logo": "https://movierulzz.asia/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796321665972,
+    "name": "sizzlepedia.in",
+    "url": "https://sizzlepedia.in/",
+    "site": "sizzlepedia.in",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=sizzlepedia.in&sz=128",
     "pinned": false,
     "pinnedAt": null
   }
