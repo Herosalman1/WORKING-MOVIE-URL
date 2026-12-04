@@ -1358,5 +1358,15 @@
     "logo": "https://www.google.com/s2/favicons?domain=sizzlepedia.in&sz=128",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1796394521116,
+    "name": "hdplay4u.tv",
+    "url": "https://hdplay4u.tv/?type=movie",
+    "site": "hdplay4u.tv",
+    "customLogo": "",
+    "logo": "https://hdplay4u.tv/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
