@@ -4,7 +4,7 @@
     "name": "hdplay4u.tv",
     "url": "https://hdplay4u.tv/?type=movie",
     "site": "hdplay4u.tv",
-    "customLogo": "",
+    "customLogo": "https://hdplay4u.tv/favicon.ico",
     "logo": "https://hdplay4u.tv/favicon.ico",
     "pinned": true,
     "pinnedAt": 1796394525950
@@ -1366,6 +1366,16 @@
     "site": "sizzlepedia.in",
     "customLogo": "",
     "logo": "https://www.google.com/s2/favicons?domain=sizzlepedia.in&sz=128",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796406443826,
+    "name": "4khdhub.one",
+    "url": "https://4khdhub.one/",
+    "site": "4khdhub.one",
+    "customLogo": "",
+    "logo": "https://4khdhub.one/favicon.ico",
     "pinned": false,
     "pinnedAt": null
   }
