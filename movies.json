@@ -1374,8 +1374,18 @@
     "name": "4khdhub.one",
     "url": "https://4khdhub.one/",
     "site": "4khdhub.one",
-    "customLogo": "",
+    "customLogo": "https://4khdhub.one/favicon.ico",
     "logo": "https://4khdhub.one/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
+  },
+  {
+    "id": 1796461658342,
+    "name": "youtube.com",
+    "url": "https://www.youtube.com/",
+    "site": "youtube.com",
+    "customLogo": "",
+    "logo": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
     "pinned": false,
     "pinnedAt": null
   }
