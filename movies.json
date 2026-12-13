@@ -1,5 +1,15 @@
 [
   {
+    "id": 1797165903376,
+    "name": "go6.india4movies.click",
+    "url": "https://go6.india4movies.click/",
+    "site": "india4movies.click",
+    "customLogo": "",
+    "logo": "https://icons.duckduckgo.com/ip3/go6.india4movies.click.ico",
+    "pinned": true,
+    "pinnedAt": 1797166035303
+  },
+  {
     "id": 1796394521116,
     "name": "hdplay4u.tv",
     "url": "https://hdplay4u.tv/?type=movie",
@@ -1398,16 +1408,6 @@
     "site": "123movies.digital",
     "customLogo": "https://123movies.digital/favicon.ico",
     "logo": "https://123movies.digital/favicon.ico",
-    "pinned": false,
-    "pinnedAt": null
-  },
-  {
-    "id": 1797165903376,
-    "name": "go6.india4movies.click",
-    "url": "https://go6.india4movies.click/",
-    "site": "india4movies.click",
-    "customLogo": "",
-    "logo": "https://icons.duckduckgo.com/ip3/go6.india4movies.click.ico",
     "pinned": false,
     "pinnedAt": null
   }
