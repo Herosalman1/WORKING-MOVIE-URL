@@ -232,14 +232,6 @@
     "customLogo": ""
   },
   {
-    "id": 1796044152940,
-    "name": "driftly.live",
-    "url": "https://driftly.live/title/movie/1185344",
-    "site": "driftly.live",
-    "logo": "https://www.google.com/s2/favicons?domain=driftly.live&sz=64",
-    "customLogo": ""
-  },
-  {
     "id": 1796044131528,
     "name": "rivo.st",
     "url": "https://rivo.st/movie/1595124-steps",
@@ -1404,7 +1396,7 @@
     "name": "123movies.digital",
     "url": "https://123movies.digital/home",
     "site": "123movies.digital",
-    "customLogo": "",
+    "customLogo": "https://123movies.digital/favicon.ico",
     "logo": "https://123movies.digital/favicon.ico",
     "pinned": false,
     "pinnedAt": null
