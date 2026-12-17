@@ -1410,5 +1410,15 @@
     "logo": "https://123movies.digital/favicon.ico",
     "pinned": false,
     "pinnedAt": null
+  },
+  {
+    "id": 1797511386790,
+    "name": "dekho.fun",
+    "url": "https://www.dekho.fun/",
+    "site": "dekho.fun",
+    "customLogo": "",
+    "logo": "https://www.dekho.fun/favicon.ico",
+    "pinned": false,
+    "pinnedAt": null
   }
 ]
